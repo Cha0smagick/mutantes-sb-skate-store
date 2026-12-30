@@ -68,20 +68,26 @@ function prepared(rec) {
   return { cat: recCategory(rec), vendorKey: norm(rec.vendor).split(" ")[0] || "", toks, nums, colors };
 }
 
-function score(a, b) {
+function score(a, b, relax = false) {
   if (!a.cat || a.cat !== b.cat) return 0;
   if (a.vendorKey !== b.vendorKey && !a.vendorKey.includes(b.vendorKey) && !b.vendorKey.includes(a.vendorKey)) return 0;
   if (numsKey(a.nums) !== numsKey(b.nums)) return 0;
-  if (a.colors !== b.colors) return 0;
-  const sa = new Set(a.toks), sb = new Set(b.toks);
+  // En modo relajado (tienda de marca) el color solo se exige si ambos titulos lo traen.
+  const colorsOk = a.colors === b.colors || (relax && (a.colors === "" || b.colors === ""));
+  if (!colorsOk) return 0;
+  // En modo relajado el nombre de la marca no cuenta como token y basta 1 token comun.
+  const drop = t => relax && (t === a.vendorKey || t === b.vendorKey);
+  const sa = new Set(relax ? a.toks.filter(t => !drop(t)) : a.toks);
+  const sb = new Set(relax ? b.toks.filter(t => !drop(t)) : b.toks);
   let inter = 0;
   for (const t of sa) if (sb.has(t)) inter++;
-  if (inter < 2) return 0;
+  if (inter < (relax ? 1 : 2)) return 0;
   return inter / (sa.size + sb.size - inter);
 }
 
 // Devuelve pares { score, a, b } de articulos que parecen el mismo producto en dos catalogos.
-export function matchCatalogs(A, B, threshold = 0.8) {
+// relax: para tiendas de marca (etnies, Emerica...) donde el titulo es solo el modelo y el color no va en el titulo.
+export function matchCatalogs(A, B, threshold = 0.8, { relax = false } = {}) {
   const bIndex = new Map();
   for (const rec of B) {
     const p = prepared(rec);
@@ -95,7 +101,7 @@ export function matchCatalogs(A, B, threshold = 0.8) {
     const pa = prepared(recA);
     if (!pa.cat) continue;
     for (const { rec, p } of bIndex.get(pa.cat + "|" + pa.vendorKey) || []) {
-      const s = score(pa, p);
+      const s = score(pa, p, relax);
       if (s >= threshold) out.push({ score: s, a: recA, b: rec });
     }
   }
@@ -167,7 +173,8 @@ export function buildProducts(retailers, catalogs, { threshold = 0.8, checkedAt 
 
   for (let i = 0; i < ids.length; i++) {
     for (let j = i + 1; j < ids.length; j++) {
-      for (const p of matchCatalogs(catalogs[ids[i]], catalogs[ids[j]], threshold)) {
+      const relax = !!(byId.get(ids[i]).brandStore || byId.get(ids[j]).brandStore);
+      for (const p of matchCatalogs(catalogs[ids[i]], catalogs[ids[j]], threshold, { relax })) {
         union(`${ids[i]}::${p.a.id}`, `${ids[j]}::${p.b.id}`);
       }
     }
@@ -229,6 +236,8 @@ export function buildProducts(retailers, catalogs, { threshold = 0.8, checkedAt 
       image: offers.find(o => o.image)?.image || null,
       currency: offers[0].currency,
       market: byId.get(entries[0][0]).market,
+      // match: "model" = incluye una tienda de marca y solo coinciden marca+modelo (el color/variante puede variar)
+      match: entries.some(([rid]) => byId.get(rid).brandStore) ? "model" : "exact",
       offers,
     });
   }

@@ -50,6 +50,7 @@ const T = {
     fullDisclosure: "Más información",
     priceNote: "Precio del artículo en la tienda, sin envío ni impuestos. Puede haber cambiado desde la verificación.",
     fxNote: d => `Las ofertas en otra moneda se convierten a USD con la tasa del ${d} (open.er-api.com). Sin envío ni impuestos.`,
+    matchNote: "Emparejado por modelo: una de las tiendas es la tienda de la marca y el color o la variante puede variar entre tiendas.",
     footerAbout: "Mutantes SB store no vende ni despacha: compara precios de skate y deporte y enlaza a tiendas oficiales.",
     noProducts: "Todavía no hay productos comparados.",
     backHome: "Volver al comparador",
@@ -81,6 +82,7 @@ const T = {
     fullDisclosure: "Read more",
     priceNote: "Item price at the shop, excluding shipping and taxes. It may have changed since it was checked.",
     fxNote: d => `Offers in another currency are converted to USD at the ${d} rate (open.er-api.com). Excluding shipping and taxes.`,
+    matchNote: "Matched by model: one of the shops is the brand's own store, so colour or variant may differ between shops.",
     footerAbout: "Mutantes SB store does not sell or ship anything: it compares skate and sports prices and links to official shops.",
     noProducts: "No products compared yet.",
     backHome: "Back to the comparison",
@@ -279,6 +281,7 @@ ${rows}
       </table>
       </div>
       <p class="note">${esc(L.priceNote)} <strong>${esc(fmtDate(date, lang))}</strong>.</p>
+      ${p.match === "model" ? `<p class="note">${esc(L.matchNote)}</p>` : ""}
       ${p.offers.some(o => o.currency !== p.offers[0].currency) ? `<p class="note">${esc(L.fxNote(fmtDate(fx.date, lang)))}</p>` : ""}
       <p class="disclosure">${esc(L.disclosureShort)} <a href="${rel}${route.affiliates(lang)}">${esc(L.fullDisclosure)}</a></p>
     </div>

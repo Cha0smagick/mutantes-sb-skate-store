@@ -89,7 +89,8 @@
       "confirmed": false,
       "checkedAt": "2026-12-30",
       "note": "Pagina de creadores de etnies (vista en buscador: comision via Shopify Collabs); tambien listado en Sovrn y FlexOffers."
-    }
+    },
+    "brandStore": true
   },
   {
     "id": "emerica",
@@ -112,7 +113,8 @@
       "confirmed": false,
       "checkedAt": "2026-12-30",
       "note": "Listado de programa de afiliados visto en buscador; ficha oficial no leida."
-    }
+    },
+    "brandStore": true
   },
   {
     "id": "reebok",
@@ -135,7 +137,8 @@
       "confirmed": false,
       "checkedAt": "2026-12-30",
       "note": "Listado en Sovrn Commerce (visto en buscador)."
-    }
+    },
+    "brandStore": true
   },
   {
     "id": "decathlon",
@@ -181,7 +184,8 @@
       "confirmed": false,
       "checkedAt": "2026-12-30",
       "note": "Ficha FlexOffers (14-ago-2026): 6%, cookie 30 dias, pero con aviso 'not currently offering this affiliate program in our system'. Agregadores (getlasso, affi.io) lo listan. Confirmar antes de contar con el."
-    }
+    },
+    "brandStore": true
   },
   {
     "id": "phyzics",
@@ -204,7 +208,8 @@
       "confirmed": true,
       "checkedAt": "2026-12-30",
       "note": "Pagina oficial leida: hasta 15% de comision, cookie de 30 dias."
-    }
+    },
+    "brandStore": true
   },
   {
     "id": "pizza",
@@ -227,7 +232,8 @@
       "confirmed": false,
       "checkedAt": "2026-12-30",
       "note": "Registro UpPromote visto en buscador: 10% por venta referida."
-    }
+    },
+    "brandStore": true
   },
   {
     "id": "allbirds",
@@ -250,7 +256,8 @@
       "confirmed": false,
       "checkedAt": "2026-12-30",
       "note": "Directorio UpPromote (nicho Shoes); no leido en la web oficial del programa."
-    }
+    },
+    "brandStore": true
   },
   {
     "id": "bowflex",
@@ -319,7 +326,8 @@
       "confirmed": false,
       "checkedAt": "2026-12-30",
       "note": "Directorio UpPromote (nicho Fashion); no leido en la web oficial del programa."
-    }
+    },
+    "brandStore": true
   },
   {
     "id": "everlane",
@@ -342,7 +350,8 @@
       "confirmed": false,
       "checkedAt": "2026-12-30",
       "note": "Directorio UpPromote (nicho Fashion); no leido en la web oficial del programa."
-    }
+    },
+    "brandStore": true
   },
   {
     "id": "forever21",
@@ -365,7 +374,8 @@
       "confirmed": false,
       "checkedAt": "2026-12-30",
       "note": "Directorio UpPromote (nicho Fashion); no leido en la web oficial del programa."
-    }
+    },
+    "brandStore": true
   },
   {
     "id": "gymshark",
@@ -411,7 +421,8 @@
       "confirmed": false,
       "checkedAt": "2026-12-30",
       "note": "Directorio UpPromote (nicho Fitness); no leido en la web oficial del programa."
-    }
+    },
+    "brandStore": true
   },
   {
     "id": "oneractive",
@@ -434,7 +445,8 @@
       "confirmed": false,
       "checkedAt": "2026-12-30",
       "note": "Directorio UpPromote (nicho Apparel); no leido en la web oficial del programa."
-    }
+    },
+    "brandStore": true
   },
   {
     "id": "princesspolly",
@@ -457,7 +469,8 @@
       "confirmed": false,
       "checkedAt": "2026-12-30",
       "note": "Directorio UpPromote (nicho Fashion); no leido en la web oficial del programa."
-    }
+    },
+    "brandStore": true
   },
   {
     "id": "titanfitness",
@@ -480,7 +493,8 @@
       "confirmed": false,
       "checkedAt": "2026-12-30",
       "note": "Directorio UpPromote (nicho Fitness); no leido en la web oficial del programa."
-    }
+    },
+    "brandStore": true
   },
   {
     "id": "xeroshoes",
@@ -503,7 +517,8 @@
       "confirmed": false,
       "checkedAt": "2026-12-30",
       "note": "Directorio UpPromote (nicho Shoes); no leido en la web oficial del programa."
-    }
+    },
+    "brandStore": true
   },
   {
     "id": "firstphorm",
@@ -526,6 +541,7 @@
       "confirmed": false,
       "checkedAt": "2026-12-30",
       "note": "Directorio UpPromote (nicho Fitness); no leido en la web oficial del programa."
-    }
+    },
+    "brandStore": true
   }
 ]

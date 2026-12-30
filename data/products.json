@@ -1,5 +1,629 @@
 [
  {
+  "slug": "emerica-ksl-iii-navy-black",
+  "name": "Emerica KSL III Shoes - Navy/Black",
+  "brand": "Emerica",
+  "category": "shoes",
+  "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/7630680876485-1.jpg?v=1785342141",
+  "currency": "USD",
+  "market": "US",
+  "match": "model",
+  "offers": [
+   {
+    "retailer": "ccs",
+    "title": "Emerica KSL III Shoes - Navy/Black",
+    "url": "https://shop.ccs.com/products/emerica-ksl-iii-shoes-navy-black",
+    "price": 50,
+    "compareAt": 100,
+    "currency": "USD",
+    "usd": 50,
+    "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/7630680876485-1.jpg?v=1785342141",
+    "vendor": "Emerica",
+    "checkedAt": "2026-12-30"
+   },
+   {
+    "retailer": "routeone",
+    "title": "Emerica KSL III Skate Shoes - Navy/Black",
+    "url": "https://www.routeone.co.uk/products/emerica-ksl-iii-skate-shoes-navy-black-001194541",
+    "price": 49.95,
+    "compareAt": 76.95,
+    "currency": "GBP",
+    "usd": 63.74,
+    "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001194541_ccc4d018-6648-4193-8795-15fefaf8d63b.jpg?v=1789637095",
+    "vendor": "Emerica",
+    "checkedAt": "2026-12-30"
+   },
+   {
+    "retailer": "emerica",
+    "title": "KSL III",
+    "url": "https://www.emerica.com/products/ksl-iii-hunter-green-6102000144-533",
+    "price": 79.99,
+    "compareAt": 99.99,
+    "currency": "USD",
+    "usd": 79.99,
+    "image": "https://cdn.shopify.com/s/files/1/0538/9018/7446/files/ksl-iii-hunter-green-men-s-skate-shoes-emerica-us-low-top-vulcanized-emerica-skate-durable-skateboarding-skater-shoes-1262710389.webp?v=1792077970",
+    "vendor": "Emerica",
+    "checkedAt": "2026-12-30"
+   }
+  ]
+ },
+ {
+  "slug": "emerica-moca-navy",
+  "name": "Emerica Moca Shoes - Navy",
+  "brand": "Emerica",
+  "category": "shoes",
+  "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/7630680876997-1.jpg?v=1785283486",
+  "currency": "USD",
+  "market": "US",
+  "match": "model",
+  "offers": [
+   {
+    "retailer": "ccs",
+    "title": "Emerica Moca Shoes - Navy",
+    "url": "https://shop.ccs.com/products/emerica-moca-shoes-navy",
+    "price": 40,
+    "compareAt": 80,
+    "currency": "USD",
+    "usd": 40,
+    "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/7630680876997-1.jpg?v=1785283486",
+    "vendor": "Emerica",
+    "checkedAt": "2026-12-30"
+   },
+   {
+    "retailer": "routeone",
+    "title": "Emerica Moca Skate Shoes - Navy",
+    "url": "https://www.routeone.co.uk/products/emerica-moca-skate-shoes-navy-001194538",
+    "price": 44.95,
+    "compareAt": 59.95,
+    "currency": "GBP",
+    "usd": 57.36,
+    "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001194538_3e9da9d6-04b9-44a7-a2c4-2452df6e101b.jpg?v=1789637068",
+    "vendor": "Emerica",
+    "checkedAt": "2026-12-30"
+   },
+   {
+    "retailer": "emerica",
+    "title": "Moca",
+    "url": "https://www.emerica.com/products/moca-white-gum-6101000160-104",
+    "price": 63.99,
+    "compareAt": 79.99,
+    "currency": "USD",
+    "usd": 63.99,
+    "image": "https://cdn.shopify.com/s/files/1/0538/9018/7446/files/moca-white-gum-classic-men-s-skate-shoes-emerica-us-low-top-shoe-emerica-skate-durable-skateboarding-skater-shoes-1263883843.webp?v=1792582149",
+    "vendor": "Emerica",
+    "checkedAt": "2026-12-30"
+   }
+  ]
+ },
+ {
+  "slug": "etnies-barge-ls-burgundy-gum",
+  "name": "Etnies Barge LS Shoes - Burgundy/Gum",
+  "brand": "Etnies",
+  "category": "shoes",
+  "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001185153.jpg?v=1756212247",
+  "currency": "GBP",
+  "market": "US",
+  "match": "model",
+  "offers": [
+   {
+    "retailer": "routeone",
+    "title": "etnies Barge LS Skate Shoes - Tan/Brown/Orange",
+    "url": "https://www.routeone.co.uk/products/etnies-barge-ls-skate-shoes-tan-brown-orange-001185153",
+    "price": 29.95,
+    "compareAt": 59.95,
+    "currency": "GBP",
+    "usd": 38.22,
+    "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001185153.jpg?v=1756212247",
+    "vendor": "Etnies",
+    "checkedAt": "2026-12-30"
+   },
+   {
+    "retailer": "etnies",
+    "title": "Barge LS",
+    "url": "https://www.etnies.com/products/barge-ls-brown-tan-blue-4101000351-224",
+    "price": 41.99,
+    "compareAt": 69.99,
+    "currency": "USD",
+    "usd": 41.99,
+    "image": "https://cdn.shopify.com/s/files/1/0513/0174/4799/files/4101000351-224-S-001_c0c86256-bd17-473b-bd5f-c43c54e28ed1.webp?v=1772471662",
+    "vendor": "Etnies",
+    "checkedAt": "2026-12-30"
+   },
+   {
+    "retailer": "ccs",
+    "title": "Etnies Barge LS Shoes - Burgundy/Gum",
+    "url": "https://shop.ccs.com/products/etnies-barge-ls-shoes-burgundy-gum",
+    "price": 48,
+    "compareAt": 80,
+    "currency": "USD",
+    "usd": 48,
+    "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/7630680872289-1.jpg?v=1785197426",
+    "vendor": "Etnies",
+    "checkedAt": "2026-12-30"
+   }
+  ]
+ },
+ {
+  "slug": "etnies-emerson-white-purple",
+  "name": "Etnies Emerson Shoes - White/Purple",
+  "brand": "Etnies",
+  "category": "shoes",
+  "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/7630680816344-1.jpg?v=1776016223",
+  "currency": "USD",
+  "market": "US",
+  "match": "model",
+  "offers": [
+   {
+    "retailer": "ccs",
+    "title": "Etnies Emerson Shoes - White/Purple",
+    "url": "https://shop.ccs.com/products/etnies-emerson-shoes-white-purple",
+    "price": 26.1,
+    "compareAt": 90,
+    "currency": "USD",
+    "usd": 26.1,
+    "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/7630680816344-1.jpg?v=1776016223",
+    "vendor": "Etnies",
+    "checkedAt": "2026-12-30"
+   },
+   {
+    "retailer": "etnies",
+    "title": "Emerson",
+    "url": "https://www.etnies.com/products/emerson-tan-white-4101000602-267",
+    "price": 71.99,
+    "compareAt": 89.99,
+    "currency": "USD",
+    "usd": 71.99,
+    "image": "https://cdn.shopify.com/s/files/1/0513/0174/4799/files/SP26-EMERSON-TAN-WHITE-267-4101000602.webp?v=1772472584",
+    "vendor": "Etnies",
+    "checkedAt": "2026-12-30"
+   },
+   {
+    "retailer": "routeone",
+    "title": "etnies Emerson Skate Shoes - Black/Black/Gum",
+    "url": "https://www.routeone.co.uk/products/etnies-emerson-skate-shoes-black-black-gum-001194651",
+    "price": 74.95,
+    "compareAt": null,
+    "currency": "GBP",
+    "usd": 95.64,
+    "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001194651_37fa09f4-1f1a-4078-be14-95031bfe9d67.jpg?v=1789637149",
+    "vendor": "Etnies",
+    "checkedAt": "2026-12-30"
+   }
+  ]
+ },
+ {
+  "slug": "etnies-fader-black-white",
+  "name": "Etnies Fader Shoes - Black/White",
+  "brand": "Etnies",
+  "category": "shoes",
+  "image": "https://cdn.shopify.com/s/files/1/0513/0174/4799/files/FADER_aef3a766-4dd7-4852-8e97-77c45fca3be4.webp?v=1769880220",
+  "currency": "USD",
+  "market": "US",
+  "match": "model",
+  "offers": [
+   {
+    "retailer": "etnies",
+    "title": "Fader",
+    "url": "https://www.etnies.com/products/fader-black-green-4101000203-985",
+    "price": 51.99,
+    "compareAt": 74.99,
+    "currency": "USD",
+    "usd": 51.99,
+    "image": "https://cdn.shopify.com/s/files/1/0513/0174/4799/files/FADER_aef3a766-4dd7-4852-8e97-77c45fca3be4.webp?v=1769880220",
+    "vendor": "Etnies",
+    "checkedAt": "2026-12-30"
+   },
+   {
+    "retailer": "routeone",
+    "title": "etnies Fader Skate Shoes - Black/White",
+    "url": "https://www.routeone.co.uk/products/etnies-fader-skate-shoes-black-white-001194653",
+    "price": 44.95,
+    "compareAt": 64.95,
+    "currency": "GBP",
+    "usd": 57.36,
+    "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001194653.jpg?v=1789460510",
+    "vendor": "Etnies",
+    "checkedAt": "2026-12-30"
+   },
+   {
+    "retailer": "ccs",
+    "title": "Etnies Fader Shoes - Black/White",
+    "url": "https://shop.ccs.com/products/etnies-fader-shoes-black-white",
+    "price": 84.95,
+    "compareAt": 85,
+    "currency": "USD",
+    "usd": 84.95,
+    "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/7630680880826-1.jpg?v=1785514612",
+    "vendor": "Etnies",
+    "checkedAt": "2026-12-30"
+   }
+  ]
+ },
+ {
+  "slug": "etnies-loot-white-pink-blue",
+  "name": "Etnies Loot Shoes - White/Pink/Blue",
+  "brand": "Etnies",
+  "category": "shoes",
+  "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/7630680807069-1.jpg?v=1776016218",
+  "currency": "USD",
+  "market": "US",
+  "match": "model",
+  "offers": [
+   {
+    "retailer": "ccs",
+    "title": "Etnies Loot Shoes - White/Pink/Blue",
+    "url": "https://shop.ccs.com/products/etnies-loot-shoes-white-pink-blue",
+    "price": 31.9,
+    "compareAt": 110,
+    "currency": "USD",
+    "usd": 31.9,
+    "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/7630680807069-1.jpg?v=1776016218",
+    "vendor": "Etnies",
+    "checkedAt": "2026-12-30"
+   },
+   {
+    "retailer": "routeone",
+    "title": "etnies Loot Skate Shoes - White/Green",
+    "url": "https://www.routeone.co.uk/products/etnies-loot-skate-shoes-white-green-001183347",
+    "price": 34.95,
+    "compareAt": 74.95,
+    "currency": "GBP",
+    "usd": 44.6,
+    "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001183347.jpg?v=1758637741",
+    "vendor": "Etnies",
+    "checkedAt": "2026-12-30"
+   },
+   {
+    "retailer": "etnies",
+    "title": "Loot",
+    "url": "https://www.etnies.com/products/loot-navy-white-4101000584-472",
+    "price": 53.99,
+    "compareAt": 89.99,
+    "currency": "USD",
+    "usd": 53.99,
+    "image": "https://cdn.shopify.com/s/files/1/0513/0174/4799/files/4101000584-472-S-001copie.webp?v=1772470980",
+    "vendor": "Etnies",
+    "checkedAt": "2026-12-30"
+   }
+  ]
+ },
+ {
+  "slug": "etnies-loot-wr-black-grey",
+  "name": "Etnies Loot WR Shoes - Black/Grey",
+  "brand": "Etnies",
+  "category": "shoes",
+  "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001194657.jpg?v=1794581571",
+  "currency": "GBP",
+  "market": "US",
+  "match": "model",
+  "offers": [
+   {
+    "retailer": "routeone",
+    "title": "etnies Loot WR Skate Shoes - Tan/Brown",
+    "url": "https://www.routeone.co.uk/products/etnies-loot-wr-skate-shoes-tan-brown-001194657",
+    "price": 64.95,
+    "compareAt": 84.95,
+    "currency": "GBP",
+    "usd": 82.88,
+    "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001194657.jpg?v=1794581571",
+    "vendor": "Etnies",
+    "checkedAt": "2026-12-30"
+   },
+   {
+    "retailer": "ccs",
+    "title": "Etnies Loot WR Shoes - Black/Grey",
+    "url": "https://shop.ccs.com/products/etnies-loot-wr-shoes-black-grey",
+    "price": 114.95,
+    "compareAt": 115,
+    "currency": "USD",
+    "usd": 114.95,
+    "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/7630680886699-1.jpg?v=1792798335",
+    "vendor": "Etnies",
+    "checkedAt": "2026-12-30"
+   },
+   {
+    "retailer": "etnies",
+    "title": "Loot WR",
+    "url": "https://www.etnies.com/products/loot-wr-tan-brown-4101000593-289",
+    "price": 114.95,
+    "compareAt": null,
+    "currency": "USD",
+    "usd": 114.95,
+    "image": "https://cdn.shopify.com/s/files/1/0513/0174/4799/files/Elastic_20origin-FW26_20-_20LOOT_20WR_20-_20TAN-BROWN_20-_20289_20-_204101000593-2.webp?v=1789447453",
+    "vendor": "etnies",
+    "checkedAt": "2026-12-30"
+   }
+  ]
+ },
+ {
+  "slug": "etnies-fos-emerson-navy-white",
+  "name": "Etnies x Fos Emerson Shoes - Navy/White",
+  "brand": "Etnies",
+  "category": "shoes",
+  "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/7630680880260-1-1.jpg?v=1785430940",
+  "currency": "USD",
+  "market": "US",
+  "match": "model",
+  "offers": [
+   {
+    "retailer": "ccs",
+    "title": "Etnies x Fos Emerson Shoes - Navy/White",
+    "url": "https://shop.ccs.com/products/etnies-x-fos-emerson-shoes-navy-white",
+    "price": 50,
+    "compareAt": 100,
+    "currency": "USD",
+    "usd": 50,
+    "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/7630680880260-1-1.jpg?v=1785430940",
+    "vendor": "Etnies",
+    "checkedAt": "2026-12-30"
+   },
+   {
+    "retailer": "routeone",
+    "title": "etnies x Fos Emerson Skate Shoes - Navy/White",
+    "url": "https://www.routeone.co.uk/products/etnies-x-fos-emerson-skate-shoes-navy-white-001194649",
+    "price": 74.95,
+    "compareAt": null,
+    "currency": "GBP",
+    "usd": 95.64,
+    "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001194649.jpg?v=1787906576",
+    "vendor": "Etnies",
+    "checkedAt": "2026-12-30"
+   },
+   {
+    "retailer": "etnies",
+    "title": "Emerson X FOS",
+    "url": "https://www.etnies.com/products/emerson-x-fos-navy-white-4107000632-472",
+    "price": 99.95,
+    "compareAt": null,
+    "currency": "USD",
+    "usd": 99.95,
+    "image": "https://cdn.shopify.com/s/files/1/0513/0174/4799/files/Elastic_20origin-FW26_20-_20EMERSON_20X_20FOS_20-_20NAVY-WHITE_20-_20472_20-_204107000632.webp?v=1785408044",
+    "vendor": "etnies",
+    "checkedAt": "2026-12-30"
+   }
+  ]
+ },
+ {
+  "slug": "primitive-mcclung-hornet-spectra-black-125",
+  "name": "Primitive Mcclung Hornet Spectra Skateboard Deck - Black - 8.125\"",
+  "brand": "Primitive",
+  "category": "decks",
+  "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/194942426605-1.jpg?v=1794374569",
+  "currency": "USD",
+  "market": "US",
+  "match": "model",
+  "offers": [
+   {
+    "retailer": "ccs",
+    "title": "Primitive Mcclung Hornet Spectra Skateboard Deck - Black - 8.125\"",
+    "url": "https://shop.ccs.com/products/primitive-mcclung-hornet-spectra-skateboard-deck-black-8-125",
+    "price": 69.95,
+    "compareAt": 70,
+    "currency": "USD",
+    "usd": 69.95,
+    "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/194942426605-1.jpg?v=1794374569",
+    "vendor": "Primitive",
+    "checkedAt": "2026-12-30"
+   },
+   {
+    "retailer": "primitive",
+    "title": "McCLUNG HORNET SPECTRA DECK - 8.125\"",
+    "url": "https://www.primitiveskate.com/products/mcclung-hornet-spectra-deck",
+    "price": 70,
+    "compareAt": null,
+    "currency": "USD",
+    "usd": 70,
+    "image": "https://cdn.shopify.com/s/files/1/0342/5665/files/PS26W0079_McCLUNG-HORNET-SPECTRA-DECK.jpg?v=1794018184",
+    "vendor": "- Primitive",
+    "checkedAt": "2026-12-30"
+   },
+   {
+    "retailer": "routeone",
+    "title": "Primitive McClung Hornet Spectra Skateboard Deck - 8.125\"",
+    "url": "https://www.routeone.co.uk/products/primitive-mcclung-hornet-spectra-skateboard-deck-8-125-001199841",
+    "price": 79.95,
+    "compareAt": null,
+    "currency": "GBP",
+    "usd": 102.02,
+    "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001199841.jpg?v=1797265849",
+    "vendor": "Primitive",
+    "checkedAt": "2026-12-30"
+   }
+  ]
+ },
+ {
+  "slug": "primitive-ripper-mota-multi-125",
+  "name": "Primitive Ripper Mota Skateboard Deck - Multi - 8.125\"",
+  "brand": "Primitive",
+  "category": "decks",
+  "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/194942426520-1.jpg?v=1794374724",
+  "currency": "USD",
+  "market": "US",
+  "match": "model",
+  "offers": [
+   {
+    "retailer": "ccs",
+    "title": "Primitive Ripper Mota Skateboard Deck - Multi - 8.125\"",
+    "url": "https://shop.ccs.com/products/primitive-ripper-mota-skateboard-deck-multi-8-125",
+    "price": 69.95,
+    "compareAt": 70,
+    "currency": "USD",
+    "usd": 69.95,
+    "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/194942426520-1.jpg?v=1794374724",
+    "vendor": "Primitive",
+    "checkedAt": "2026-12-30"
+   },
+   {
+    "retailer": "primitive",
+    "title": "Ripper Mota Deck - 8.125\"",
+    "url": "https://www.primitiveskate.com/products/ripper-mota-deck",
+    "price": 70,
+    "compareAt": null,
+    "currency": "USD",
+    "usd": 70,
+    "image": "https://cdn.shopify.com/s/files/1/0342/5665/files/PS26W0071_MOTA-RIPPER-DECK.jpg?v=1794017095",
+    "vendor": "- Primitive",
+    "checkedAt": "2026-12-30"
+   },
+   {
+    "retailer": "routeone",
+    "title": "Primitive Mota Ripper Skateboard Deck - 8.125\"",
+    "url": "https://www.routeone.co.uk/products/primitive-mota-ripper-skateboard-deck-8-125-001199833",
+    "price": 79.95,
+    "compareAt": null,
+    "currency": "GBP",
+    "usd": 102.02,
+    "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001199833.jpg?v=1797265297",
+    "vendor": "Primitive",
+    "checkedAt": "2026-12-30"
+   }
+  ]
+ },
+ {
+  "slug": "primitive-rodriguez-breakthrough-multi-25",
+  "name": "Primitive Rodriguez Breakthrough Skateboard Deck - Multi - 8.25\"",
+  "brand": "Primitive",
+  "category": "decks",
+  "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/194942426513-1.jpg?v=1794374775",
+  "currency": "USD",
+  "market": "US",
+  "match": "model",
+  "offers": [
+   {
+    "retailer": "ccs",
+    "title": "Primitive Rodriguez Breakthrough Skateboard Deck - Multi - 8.25\"",
+    "url": "https://shop.ccs.com/products/primitive-rodriguez-breakthrough-skateboard-deck-multi-8-25",
+    "price": 69.95,
+    "compareAt": 70,
+    "currency": "USD",
+    "usd": 69.95,
+    "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/194942426513-1.jpg?v=1794374775",
+    "vendor": "Primitive",
+    "checkedAt": "2026-12-30"
+   },
+   {
+    "retailer": "primitive",
+    "title": "Rodriguez Breakthrough Deck - 8.25\"",
+    "url": "https://www.primitiveskate.com/products/rodriguez-breakthrough-deck",
+    "price": 70,
+    "compareAt": null,
+    "currency": "USD",
+    "usd": 70,
+    "image": "https://cdn.shopify.com/s/files/1/0342/5665/files/PS26W0070_RODRIGUEZ-BREAKTHROUGH-DECK.jpg?v=1794016959",
+    "vendor": "- Primitive",
+    "checkedAt": "2026-12-30"
+   },
+   {
+    "retailer": "routeone",
+    "title": "Primitive Rodriguez Breakthrough Skateboard Deck - 8.25\"",
+    "url": "https://www.routeone.co.uk/products/primitive-rodriguez-breakthrough-skateboard-deck-8-25-001199832",
+    "price": 79.95,
+    "compareAt": null,
+    "currency": "GBP",
+    "usd": 102.02,
+    "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001199832.jpg?v=1797265203",
+    "vendor": "Primitive",
+    "checkedAt": "2026-12-30"
+   }
+  ]
+ },
+ {
+  "slug": "primitive-vianna-tamarin-spectra-black-38",
+  "name": "Primitive Vianna Tamarin Spectra Skateboard Deck - Black - 8.38\"",
+  "brand": "Primitive",
+  "category": "decks",
+  "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/194942426599-1.jpg?v=1794374826",
+  "currency": "USD",
+  "market": "US",
+  "match": "model",
+  "offers": [
+   {
+    "retailer": "ccs",
+    "title": "Primitive Vianna Tamarin Spectra Skateboard Deck - Black - 8.38\"",
+    "url": "https://shop.ccs.com/products/primitive-vianna-tamarin-spectra-skateboard-deck-black-8-38",
+    "price": 69.95,
+    "compareAt": 70,
+    "currency": "USD",
+    "usd": 69.95,
+    "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/194942426599-1.jpg?v=1794374826",
+    "vendor": "Primitive",
+    "checkedAt": "2026-12-30"
+   },
+   {
+    "retailer": "primitive",
+    "title": "Vianna Tamarin Spectra Deck - 8.38\"",
+    "url": "https://www.primitiveskate.com/products/vianna-tamarin-spectra-deck",
+    "price": 70,
+    "compareAt": null,
+    "currency": "USD",
+    "usd": 70,
+    "image": "https://cdn.shopify.com/s/files/1/0342/5665/files/PS26W0078_VIANNA-TAMARIN-SPECTRA-DECK.jpg?v=1794017906",
+    "vendor": "- Primitive",
+    "checkedAt": "2026-12-30"
+   },
+   {
+    "retailer": "routeone",
+    "title": "Primitive Vianna Tamarin Spectra Skateboard Deck - 8.38\"",
+    "url": "https://www.routeone.co.uk/products/primitive-vianna-tamarin-spectra-skateboard-deck-8-38-001199840",
+    "price": 79.95,
+    "compareAt": null,
+    "currency": "GBP",
+    "usd": 102.02,
+    "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001199840.jpg?v=1797265805",
+    "vendor": "Primitive",
+    "checkedAt": "2026-12-30"
+   }
+  ]
+ },
+ {
+  "slug": "primitive-williams-panther-spectra-black-25",
+  "name": "Primitive Williams Panther Spectra Skateboard Deck - Black - 8.25\"",
+  "brand": "Primitive",
+  "category": "decks",
+  "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/194942426568-1.jpg?v=1794374878",
+  "currency": "USD",
+  "market": "US",
+  "match": "model",
+  "offers": [
+   {
+    "retailer": "ccs",
+    "title": "Primitive Williams Panther Spectra Skateboard Deck - Black - 8.25\"",
+    "url": "https://shop.ccs.com/products/primitive-williams-panther-spectra-skateboard-deck-black-8-25",
+    "price": 69.95,
+    "compareAt": 70,
+    "currency": "USD",
+    "usd": 69.95,
+    "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/194942426568-1.jpg?v=1794374878",
+    "vendor": "Primitive",
+    "checkedAt": "2026-12-30"
+   },
+   {
+    "retailer": "primitive",
+    "title": "Williams Panther Spectra Deck - 8.25\"",
+    "url": "https://www.primitiveskate.com/products/williams-panther-spectra-deck",
+    "price": 70,
+    "compareAt": null,
+    "currency": "USD",
+    "usd": 70,
+    "image": "https://cdn.shopify.com/s/files/1/0342/5665/files/PS26W0075_WILLIAMS-PANTHER-SPECTRA-DECK.jpg?v=1794017768",
+    "vendor": "- Primitive",
+    "checkedAt": "2026-12-30"
+   },
+   {
+    "retailer": "routeone",
+    "title": "Primitive Williams Panther Spectra Skateboard Deck - 8.25\"",
+    "url": "https://www.routeone.co.uk/products/primitive-williams-panther-spectra-skateboard-deck-8-25-001199837",
+    "price": 79.95,
+    "compareAt": null,
+    "currency": "GBP",
+    "usd": 102.02,
+    "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001199837.jpg?v=1797265666",
+    "vendor": "Primitive",
+    "checkedAt": "2026-12-30"
+   }
+  ]
+ },
+ {
   "slug": "adidas-aloha-super-legend-ink-crystal-white-grey",
   "name": "Adidas Aloha Super Shoes - Legend Ink/Crystal White/Grey",
   "brand": "Adidas",
@@ -7,6 +631,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198328869277-1.jpg?v=1780458130",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -42,6 +667,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198328856680-1.jpg?v=1787790256",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -77,6 +703,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001186129.jpg?v=1770123196",
   "currency": "GBP",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "routeone",
@@ -112,6 +739,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/products/193101577196-1.jpg?v=1614996592",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -147,6 +775,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001193529.jpg?v=1790694448",
   "currency": "GBP",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "routeone",
@@ -182,6 +811,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198332968348-1.png?v=1784335472",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -217,6 +847,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198334282633-1.jpg?v=1784335568",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -252,6 +883,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198328782316-1.jpg?v=1782518717",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -287,6 +919,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198328855416-1.jpg?v=1787887946",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -322,6 +955,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198337450121-1.jpg?v=1796708859",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -357,6 +991,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198328784075-1.jpg?v=1787701754",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -392,6 +1027,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198328806951-1.jpg?v=1780589035",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -427,6 +1063,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198332807364-1.jpg?v=1786603861",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -462,6 +1099,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/199204664863-1_c4a0f91a-e05d-4568-a386-3cafc22f89b6.jpg?v=1794505732",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -497,6 +1135,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198328820780-1.jpg?v=1787702833",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -532,6 +1171,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198328664759-1.jpg?v=1780458130",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -567,6 +1207,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198328796764-1.jpg?v=1786668796",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -602,6 +1243,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198321481964-1.jpg?v=1771385345",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -637,6 +1279,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198328665701-1.jpg?v=1782518691",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -672,6 +1315,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198328666470-1.jpg?v=1787887806",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -707,6 +1351,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198328432952-1.jpg?v=1780125641",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -742,6 +1387,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198328651933-1.jpg?v=1784336220",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -777,6 +1423,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198332803168-1.jpg?v=1784336131",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -812,6 +1459,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198338558840-1.jpg?v=1796708750",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -847,6 +1495,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198337944316-1.jpg?v=1789360162",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -882,6 +1531,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001197751.jpg?v=1790696443",
   "currency": "GBP",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "routeone",
@@ -917,6 +1567,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001192099.jpg?v=1777025861",
   "currency": "GBP",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "routeone",
@@ -952,6 +1603,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/888560390546-1.jpg?v=1785575446",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -987,6 +1639,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001190668.jpg?v=1769187051",
   "currency": "GBP",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "routeone",
@@ -1022,6 +1675,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001192101.jpg?v=1777027312",
   "currency": "GBP",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "routeone",
@@ -1057,6 +1711,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001197753.jpg?v=1790696528",
   "currency": "GBP",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "routeone",
@@ -1092,6 +1747,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001197752.jpg?v=1790696480",
   "currency": "GBP",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "routeone",
@@ -1127,6 +1783,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/810212841281-1.jpg?v=1790221362",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -1162,6 +1819,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/810212841274-1.jpg?v=1790221428",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -1197,6 +1855,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/810212841328-1.jpg?v=1790296356",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -1232,6 +1891,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/BQ98D0F-1.jpg?v=1776560528",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -1267,6 +1927,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/BQ9D155-1.jpg?v=1784336487",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -1302,6 +1963,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/BQ9CC6E-1.jpg?v=1784596767",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -1337,6 +1999,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/BQA05AF-1.jpg?v=1792268254",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -1372,6 +2035,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/BQA05A4-1.jpg?v=1792268451",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -1407,6 +2071,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/BQ9D153-1.jpg?v=1784336828",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -1442,6 +2107,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/BQ9CC64-1.jpg?v=1784267370",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -1477,6 +2143,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/BQA06C0-1.jpg?v=1792458307",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -1512,6 +2179,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/199027086934-1.jpg?v=1792032152",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -1547,6 +2215,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/199027064192-1.jpg?v=1788909092",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -1582,6 +2251,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/199027064437-1.jpg?v=1788909204",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -1617,6 +2287,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/199027064239-1.jpg?v=1783040250",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -1652,6 +2323,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/199027065830-1.jpg?v=1788994252",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -1687,6 +2359,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/products/brixton-oath-iii-snap-back-hat-black.jpg?v=1614998313",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -1722,6 +2395,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/9361834039385-1.jpg?v=1787280295",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -1757,6 +2431,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/9361834039330-1.jpg?v=1787280322",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -1792,6 +2467,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/9361834045546-1.jpg?v=1787280834",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -1827,6 +2503,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/9361834061737-1.jpg?v=1795150964",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -1862,6 +2539,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/9361834056566-1.jpg?v=1795151863",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -1897,6 +2575,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/9361834065940-1.jpg?v=1795053417",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -1932,6 +2611,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/9361834065995-1.jpg?v=1795153886",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -1967,6 +2647,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/9361834038036-1.jpg?v=1787366367",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -2002,6 +2683,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/9361834066053-1.jpg?v=1795054221",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -2037,6 +2719,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/9361834038586-1.jpg?v=1787366567",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -2072,6 +2755,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001172969_906d5de2-1542-4359-b67e-5da8eac292c0.jpg?v=1759229663",
   "currency": "GBP",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "routeone",
@@ -2107,6 +2791,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/9361834066190-1.jpg?v=1795054666",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -2142,6 +2827,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/9361834050298-1.jpg?v=1787282174",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -2177,6 +2863,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001196517.jpg?v=1789051417",
   "currency": "GBP",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "routeone",
@@ -2212,6 +2899,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/9361834037886-1.jpg?v=1787367278",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -2247,6 +2935,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/9361834054012-1.jpg?v=1792739968",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -2282,6 +2971,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/9361834054081-1.jpg?v=1792740012",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -2317,6 +3007,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/9361834053954-1.jpg?v=1792740162",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -2352,6 +3043,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/9361834053657-1.jpg?v=1792740260",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -2387,6 +3079,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/9361834055286-1.jpg?v=1792740451",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -2422,6 +3115,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/9361834055231-1.jpg?v=1792775752",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -2457,6 +3151,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/9361834053718-1.jpg?v=1791928162",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -2492,6 +3187,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/9361834054364-1.jpg?v=1792740605",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -2527,6 +3223,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001196335.jpg?v=1793717960",
   "currency": "GBP",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "routeone",
@@ -2562,6 +3259,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/9361834054937-1.jpg?v=1792740712",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -2597,6 +3295,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/9361834054432-1.jpg?v=1792740819",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -2632,6 +3331,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/9361834053411-1.jpg?v=1792740919",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -2667,6 +3367,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/889846357246-1.jpg?v=1793320663",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -2702,6 +3403,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/889846357277-1.jpg?v=1793321092",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -2737,6 +3439,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/194436197387-1.jpg?v=1782520252",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -2772,6 +3475,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/193172689583-1.jpg?v=1798087365",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -2807,6 +3511,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/193172689521-1.jpg?v=1798087667",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -2842,6 +3547,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/193172689545-1.jpg?v=1798087715",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -2877,6 +3583,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/193172689569-1.jpg?v=1798087962",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -2912,6 +3619,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/193172671267-1.jpg?v=1789535015",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -2947,6 +3655,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/193172689644-1.jpg?v=1798088161",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -2982,6 +3691,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/193172689668-1.jpg?v=1798088209",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -3017,6 +3727,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/BQ9CC8C-1.jpg?v=1784267474",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -3052,6 +3763,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/BQA05BE-1.jpg?v=1792270081",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -3087,6 +3799,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/BQ9D16B-1.jpg?v=1784337365",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -3122,6 +3835,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/BQ9D9D5-1.jpg?v=1793466469",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -3157,6 +3871,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001183763.jpg?v=1760456646",
   "currency": "GBP",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "routeone",
@@ -3185,140 +3900,144 @@
   ]
  },
  {
-  "slug": "emerica-ksl-iii-black-white-white",
-  "name": "Emerica KSL III Shoes - Black/White/White",
+  "slug": "emerica-mute-navy",
+  "name": "Emerica Mute Skate Shoes - Navy",
   "brand": "Emerica",
   "category": "shoes",
-  "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/7630680857910-1.jpg?v=1770616285",
-  "currency": "USD",
-  "market": "US",
+  "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001187340.jpg?v=1762779736",
+  "currency": "GBP",
+  "market": "UK",
+  "match": "model",
   "offers": [
    {
-    "retailer": "ccs",
-    "title": "Emerica KSL III Shoes - Black/White/White",
-    "url": "https://shop.ccs.com/products/emerica-ksl-iii-shoes-black-white-white",
-    "price": 60,
-    "compareAt": 100,
-    "currency": "USD",
-    "usd": 60,
-    "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/7630680857910-1.jpg?v=1770616285",
-    "vendor": "Emerica",
-    "checkedAt": "2026-12-30"
-   },
-   {
     "retailer": "routeone",
-    "title": "Emerica KSL III Skate Shoes - Black/White/White",
-    "url": "https://www.routeone.co.uk/products/emerica-ksl-iii-skate-shoes-black-white-white-001194542",
-    "price": 49.95,
-    "compareAt": 76.95,
-    "currency": "GBP",
-    "usd": 63.74,
-    "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001194542_5d927586-5402-427c-be1a-1e9035355f08.jpg?v=1789637122",
-    "vendor": "Emerica",
-    "checkedAt": "2026-12-30"
-   }
-  ]
- },
- {
-  "slug": "emerica-ksl-iii-navy-black",
-  "name": "Emerica KSL III Shoes - Navy/Black",
-  "brand": "Emerica",
-  "category": "shoes",
-  "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/7630680876485-1.jpg?v=1785342141",
-  "currency": "USD",
-  "market": "US",
-  "offers": [
-   {
-    "retailer": "ccs",
-    "title": "Emerica KSL III Shoes - Navy/Black",
-    "url": "https://shop.ccs.com/products/emerica-ksl-iii-shoes-navy-black",
-    "price": 50,
-    "compareAt": 100,
-    "currency": "USD",
-    "usd": 50,
-    "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/7630680876485-1.jpg?v=1785342141",
-    "vendor": "Emerica",
-    "checkedAt": "2026-12-30"
-   },
-   {
-    "retailer": "routeone",
-    "title": "Emerica KSL III Skate Shoes - Navy/Black",
-    "url": "https://www.routeone.co.uk/products/emerica-ksl-iii-skate-shoes-navy-black-001194541",
-    "price": 49.95,
-    "compareAt": 76.95,
-    "currency": "GBP",
-    "usd": 63.74,
-    "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001194541_ccc4d018-6648-4193-8795-15fefaf8d63b.jpg?v=1789637095",
-    "vendor": "Emerica",
-    "checkedAt": "2026-12-30"
-   }
-  ]
- },
- {
-  "slug": "emerica-moca-black-black",
-  "name": "Emerica Moca Shoes - Black/Black",
-  "brand": "Emerica",
-  "category": "shoes",
-  "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/7630680876652-1.jpg?v=1785342170",
-  "currency": "USD",
-  "market": "US",
-  "offers": [
-   {
-    "retailer": "ccs",
-    "title": "Emerica Moca Shoes - Black/Black",
-    "url": "https://shop.ccs.com/products/emerica-moca-shoes-black-black",
-    "price": 48,
-    "compareAt": 80,
-    "currency": "USD",
-    "usd": 48,
-    "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/7630680876652-1.jpg?v=1785342170",
-    "vendor": "Emerica",
-    "checkedAt": "2026-12-30"
-   },
-   {
-    "retailer": "routeone",
-    "title": "Emerica Moca Skate Shoes - Black",
-    "url": "https://www.routeone.co.uk/products/emerica-moca-skate-shoes-black-001190197",
-    "price": 59.95,
-    "compareAt": null,
-    "currency": "GBP",
-    "usd": 76.5,
-    "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001190197.jpg?v=1775143828",
-    "vendor": "Emerica",
-    "checkedAt": "2026-12-30"
-   }
-  ]
- },
- {
-  "slug": "emerica-moca-navy",
-  "name": "Emerica Moca Shoes - Navy",
-  "brand": "Emerica",
-  "category": "shoes",
-  "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/7630680876997-1.jpg?v=1785283486",
-  "currency": "USD",
-  "market": "US",
-  "offers": [
-   {
-    "retailer": "ccs",
-    "title": "Emerica Moca Shoes - Navy",
-    "url": "https://shop.ccs.com/products/emerica-moca-shoes-navy",
-    "price": 40,
-    "compareAt": 80,
-    "currency": "USD",
-    "usd": 40,
-    "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/7630680876997-1.jpg?v=1785283486",
-    "vendor": "Emerica",
-    "checkedAt": "2026-12-30"
-   },
-   {
-    "retailer": "routeone",
-    "title": "Emerica Moca Skate Shoes - Navy",
-    "url": "https://www.routeone.co.uk/products/emerica-moca-skate-shoes-navy-001194538",
+    "title": "Emerica Mute Skate Shoes - Navy",
+    "url": "https://www.routeone.co.uk/products/emerica-mute-skate-shoes-navy-001187340",
     "price": 44.95,
-    "compareAt": 59.95,
+    "compareAt": 79.95,
     "currency": "GBP",
     "usd": 57.36,
-    "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001194538_3e9da9d6-04b9-44a7-a2c4-2452df6e101b.jpg?v=1789637068",
+    "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001187340.jpg?v=1762779736",
+    "vendor": "Emerica",
+    "checkedAt": "2026-12-30"
+   },
+   {
+    "retailer": "emerica",
+    "title": "Mute",
+    "url": "https://www.emerica.com/products/mute-white-light-grey-6101000157-135",
+    "price": 71.99,
+    "compareAt": 89.99,
+    "currency": "USD",
+    "usd": 71.99,
+    "image": "https://cdn.shopify.com/s/files/1/0538/9018/7446/files/mute-white-light-grey-men-s-skate-shoes-emerica-us-low-top-vulcanized-emerica-skate-durable-skateboarding-skater-shoes-1262701571.webp?v=1792070954",
+    "vendor": "Emerica",
+    "checkedAt": "2026-12-30"
+   }
+  ]
+ },
+ {
+  "slug": "emerica-seneca-black",
+  "name": "Emerica Seneca Shoes - Black",
+  "brand": "Emerica",
+  "category": "shoes",
+  "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/7630680877123-1.jpg?v=1785342198",
+  "currency": "USD",
+  "market": "US",
+  "match": "model",
+  "offers": [
+   {
+    "retailer": "ccs",
+    "title": "Emerica Seneca Shoes - Black",
+    "url": "https://shop.ccs.com/products/emerica-seneca-shoes-black",
+    "price": 99.95,
+    "compareAt": 100,
+    "currency": "USD",
+    "usd": 99.95,
+    "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/7630680877123-1.jpg?v=1785342198",
+    "vendor": "Emerica",
+    "checkedAt": "2026-12-30"
+   },
+   {
+    "retailer": "emerica",
+    "title": "Seneca",
+    "url": "https://www.emerica.com/products/seneca-black-6101000161-001",
+    "price": 99.95,
+    "compareAt": null,
+    "currency": "USD",
+    "usd": 99.95,
+    "image": "https://cdn.shopify.com/s/files/1/0538/9018/7446/files/seneca-skate-shoe-black-suede-leo-romero-emerica-us-emerica-skate-durable-skateboarding-skater-shoes-1274130729.webp?v=1798092130",
+    "vendor": "Emerica",
+    "checkedAt": "2026-12-30"
+   }
+  ]
+ },
+ {
+  "slug": "emerica-wino-g6-slip-black-black-black",
+  "name": "Emerica Wino G6 Slip-On Shoes - Black/Black/Black",
+  "brand": "Emerica",
+  "category": "shoes",
+  "image": "https://cdn.shopify.com/s/files/1/0538/9018/7446/files/wino-g6-slip-on-black-white-gold-skate-shoes-emerica-us-low-top-vulcanized-emerica-skate-durable-skateboarding-skater-shoes-1274130770.webp?v=1798093508",
+  "currency": "USD",
+  "market": "US",
+  "match": "model",
+  "offers": [
+   {
+    "retailer": "emerica",
+    "title": "Wino G6 Slip-On",
+    "url": "https://www.emerica.com/products/wino-g6-slip-on-black-white-gold-6101000111-715",
+    "price": 59.99,
+    "compareAt": 74.99,
+    "currency": "USD",
+    "usd": 59.99,
+    "image": "https://cdn.shopify.com/s/files/1/0538/9018/7446/files/wino-g6-slip-on-black-white-gold-skate-shoes-emerica-us-low-top-vulcanized-emerica-skate-durable-skateboarding-skater-shoes-1274130770.webp?v=1798093508",
+    "vendor": "Emerica",
+    "checkedAt": "2026-12-30"
+   },
+   {
+    "retailer": "ccs",
+    "title": "Emerica Wino G6 Slip-On Shoes - Black/Black/Black",
+    "url": "https://shop.ccs.com/products/emerica-wino-g6-slip-on-shoes-black-black-black",
+    "price": 74.95,
+    "compareAt": 75,
+    "currency": "USD",
+    "usd": 74.95,
+    "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/7630680877406-1.jpg?v=1785342254",
+    "vendor": "Emerica",
+    "checkedAt": "2026-12-30"
+   }
+  ]
+ },
+ {
+  "slug": "emerica-franks-moca-brown-black",
+  "name": "Emerica x P Franks Moca Shoes - Brown/Black",
+  "brand": "Emerica",
+  "category": "shoes",
+  "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/7630961824198-1.jpg?v=1795627066",
+  "currency": "USD",
+  "market": "US",
+  "match": "model",
+  "offers": [
+   {
+    "retailer": "ccs",
+    "title": "Emerica x P Franks Moca Shoes - Brown/Black",
+    "url": "https://shop.ccs.com/products/emerica-x-p-franks-moca-shoes-brown-black",
+    "price": 84.95,
+    "compareAt": 85,
+    "currency": "USD",
+    "usd": 84.95,
+    "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/7630961824198-1.jpg?v=1795627066",
+    "vendor": "Emerica",
+    "checkedAt": "2026-12-30"
+   },
+   {
+    "retailer": "emerica",
+    "title": "Moca X P.Franks",
+    "url": "https://www.emerica.com/products/moca-x-pfranks-brown-black-6107000290-201",
+    "price": 84.95,
+    "compareAt": null,
+    "currency": "USD",
+    "usd": 84.95,
+    "image": "https://cdn.shopify.com/s/files/1/0538/9018/7446/files/moca-x-p-franks-brown-black-skate-shoes-emerica-us-emerica-skate-durable-skateboarding-skater-shoes-1274130718.webp?v=1798090029",
     "vendor": "Emerica",
     "checkedAt": "2026-12-30"
    }
@@ -3332,6 +4051,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/810222193523-1.jpg?v=1795480657",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -3367,6 +4087,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001194553.jpg?v=1789658322",
   "currency": "GBP",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "routeone",
@@ -3402,6 +4123,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001194551.jpg?v=1789658227",
   "currency": "GBP",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "routeone",
@@ -3437,6 +4159,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/7630680879103-1.jpg?v=1785283768",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -3465,176 +4188,433 @@
   ]
  },
  {
-  "slug": "etnies-emerson-black-black-gum",
-  "name": "Etnies Emerson Shoes - Black/Black/Gum",
+  "slug": "etnies-cresta-white-green-gum",
+  "name": "Etnies Cresta Skate Shoes - White/Green/Gum",
   "brand": "Etnies",
   "category": "shoes",
-  "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/7630680879783-1.jpg?v=1785197454",
+  "image": "https://cdn.shopify.com/s/files/1/0513/0174/4799/files/SP24-CRESTA-TEAL-1copie_9425aa25-9344-4d6c-b139-c362c4836834.webp?v=1772469341",
   "currency": "USD",
-  "market": "US",
+  "market": "UK",
+  "match": "model",
   "offers": [
    {
-    "retailer": "ccs",
-    "title": "Etnies Emerson Shoes - Black/Black/Gum",
-    "url": "https://shop.ccs.com/products/etnies-emerson-shoes-black-black-gum",
-    "price": 60,
-    "compareAt": 100,
+    "retailer": "etnies",
+    "title": "Cresta",
+    "url": "https://www.etnies.com/products/cresta-teal-4101000575-328",
+    "price": 41.99,
+    "compareAt": 69.99,
     "currency": "USD",
-    "usd": 60,
-    "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/7630680879783-1.jpg?v=1785197454",
+    "usd": 41.99,
+    "image": "https://cdn.shopify.com/s/files/1/0513/0174/4799/files/SP24-CRESTA-TEAL-1copie_9425aa25-9344-4d6c-b139-c362c4836834.webp?v=1772469341",
     "vendor": "Etnies",
     "checkedAt": "2026-12-30"
    },
    {
     "retailer": "routeone",
-    "title": "etnies Emerson Skate Shoes - Black/Black/Gum",
-    "url": "https://www.routeone.co.uk/products/etnies-emerson-skate-shoes-black-black-gum-001194651",
-    "price": 74.95,
-    "compareAt": null,
+    "title": "Etnies Cresta Skate Shoes - White/Green/Gum",
+    "url": "https://www.routeone.co.uk/products/etnies-cresta-skate-shoes-white-green-gum-001176850",
+    "price": 34.95,
+    "compareAt": 64.95,
     "currency": "GBP",
-    "usd": 95.64,
-    "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001194651_37fa09f4-1f1a-4078-be14-95031bfe9d67.jpg?v=1789637149",
+    "usd": 44.6,
+    "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001176850.jpg?v=1740755352",
     "vendor": "Etnies",
     "checkedAt": "2026-12-30"
    }
   ]
  },
  {
-  "slug": "etnies-fader-black-white",
-  "name": "Etnies Fader Shoes - Black/White",
+  "slug": "etnies-kingpin-2k-black-black-black",
+  "name": "Etnies Kingpin 2K Shoes - Black/Black/Black",
   "brand": "Etnies",
   "category": "shoes",
-  "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001194653.jpg?v=1789460510",
-  "currency": "GBP",
+  "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/7630680812230-1.jpg?v=1770964131",
+  "currency": "USD",
   "market": "US",
+  "match": "model",
   "offers": [
    {
-    "retailer": "routeone",
-    "title": "etnies Fader Skate Shoes - Black/White",
-    "url": "https://www.routeone.co.uk/products/etnies-fader-skate-shoes-black-white-001194653",
-    "price": 44.95,
-    "compareAt": 64.95,
-    "currency": "GBP",
-    "usd": 57.36,
-    "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001194653.jpg?v=1789460510",
+    "retailer": "ccs",
+    "title": "Etnies Kingpin 2K Shoes - Black/Black/Black",
+    "url": "https://shop.ccs.com/products/etnies-kingpin-2k-shoes-black-black-black",
+    "price": 40,
+    "compareAt": 80,
+    "currency": "USD",
+    "usd": 40,
+    "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/7630680812230-1.jpg?v=1770964131",
+    "vendor": "Etnies",
+    "checkedAt": "2026-12-30"
+   },
+   {
+    "retailer": "etnies",
+    "title": "Kingpin 2K",
+    "url": "https://www.etnies.com/products/kingpin-2k-white-black-4101000603-110",
+    "price": 79.99,
+    "compareAt": null,
+    "currency": "USD",
+    "usd": 79.99,
+    "image": "https://cdn.shopify.com/s/files/1/0513/0174/4799/files/Elastic_20origin-SP26_20-_20KINGPIN_202K_20-_20WHITE-BLACK_20-_20110_20-_204101000603.webp?v=1792407260",
+    "vendor": "etnies",
+    "checkedAt": "2026-12-30"
+   }
+  ]
+ },
+ {
+  "slug": "etnies-kingpin-black-grey-gum",
+  "name": "Etnies Kingpin Shoes - Black/Grey/Gum",
+  "brand": "Etnies",
+  "category": "shoes",
+  "image": "https://cdn.shopify.com/s/files/1/0513/0174/4799/files/KINGPIN_059efc2f-abe3-4ef0-9993-9a660fb3bd5a.webp?v=1769875474",
+  "currency": "USD",
+  "market": "US",
+  "match": "model",
+  "offers": [
+   {
+    "retailer": "etnies",
+    "title": "Kingpin",
+    "url": "https://www.etnies.com/products/kingpin-black-black",
+    "price": 48.99,
+    "compareAt": 69.99,
+    "currency": "USD",
+    "usd": 48.99,
+    "image": "https://cdn.shopify.com/s/files/1/0513/0174/4799/files/KINGPIN_059efc2f-abe3-4ef0-9993-9a660fb3bd5a.webp?v=1769875474",
     "vendor": "Etnies",
     "checkedAt": "2026-12-30"
    },
    {
     "retailer": "ccs",
-    "title": "Etnies Fader Shoes - Black/White",
-    "url": "https://shop.ccs.com/products/etnies-fader-shoes-black-white",
+    "title": "Etnies Kingpin Shoes - Black/Grey/Gum",
+    "url": "https://shop.ccs.com/products/etnies-kingpin-shoes-black-grey-gum",
     "price": 84.95,
     "compareAt": 85,
     "currency": "USD",
     "usd": 84.95,
-    "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/7630680880826-1.jpg?v=1785514612",
+    "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/7630680811394-1.jpg?v=1770703626",
     "vendor": "Etnies",
     "checkedAt": "2026-12-30"
    }
   ]
  },
  {
-  "slug": "etnies-loot-wr-black-grey",
-  "name": "Etnies Loot WR Shoes - Black/Grey",
+  "slug": "etnies-kingpin-wt-black-black",
+  "name": "Etnies Kingpin WT Shoes - Black/Black",
   "brand": "Etnies",
   "category": "shoes",
-  "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001194656.jpg?v=1794581553",
-  "currency": "GBP",
-  "market": "US",
-  "offers": [
-   {
-    "retailer": "routeone",
-    "title": "etnies Loot WR Skate Shoes - Black/Grey",
-    "url": "https://www.routeone.co.uk/products/etnies-loot-wr-skate-shoes-black-grey-001194656",
-    "price": 84.95,
-    "compareAt": null,
-    "currency": "GBP",
-    "usd": 108.4,
-    "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001194656.jpg?v=1794581553",
-    "vendor": "Etnies",
-    "checkedAt": "2026-12-30"
-   },
-   {
-    "retailer": "ccs",
-    "title": "Etnies Loot WR Shoes - Black/Grey",
-    "url": "https://shop.ccs.com/products/etnies-loot-wr-shoes-black-grey",
-    "price": 114.95,
-    "compareAt": 115,
-    "currency": "USD",
-    "usd": 114.95,
-    "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/7630680886699-1.jpg?v=1792798335",
-    "vendor": "Etnies",
-    "checkedAt": "2026-12-30"
-   }
-  ]
- },
- {
-  "slug": "etnies-loot-wr-tan-brown",
-  "name": "Etnies Loot WR Shoes - Tan/Brown",
-  "brand": "Etnies",
-  "category": "shoes",
-  "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001194657.jpg?v=1794581571",
-  "currency": "GBP",
-  "market": "US",
-  "offers": [
-   {
-    "retailer": "routeone",
-    "title": "etnies Loot WR Skate Shoes - Tan/Brown",
-    "url": "https://www.routeone.co.uk/products/etnies-loot-wr-skate-shoes-tan-brown-001194657",
-    "price": 64.95,
-    "compareAt": 84.95,
-    "currency": "GBP",
-    "usd": 82.88,
-    "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001194657.jpg?v=1794581571",
-    "vendor": "Etnies",
-    "checkedAt": "2026-12-30"
-   },
-   {
-    "retailer": "ccs",
-    "title": "Etnies Loot WR Shoes - Tan/Brown",
-    "url": "https://shop.ccs.com/products/etnies-loot-wr-shoes-tan-brown",
-    "price": 114.95,
-    "compareAt": 115,
-    "currency": "USD",
-    "usd": 114.95,
-    "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/7630680886866-1.jpg?v=1792798387",
-    "vendor": "Etnies",
-    "checkedAt": "2026-12-30"
-   }
-  ]
- },
- {
-  "slug": "etnies-fos-emerson-navy-white",
-  "name": "Etnies x Fos Emerson Shoes - Navy/White",
-  "brand": "Etnies",
-  "category": "shoes",
-  "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/7630680880260-1-1.jpg?v=1785430940",
+  "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/7630680882479-1.jpg?v=1784771495",
   "currency": "USD",
   "market": "US",
+  "match": "model",
   "offers": [
    {
     "retailer": "ccs",
-    "title": "Etnies x Fos Emerson Shoes - Navy/White",
-    "url": "https://shop.ccs.com/products/etnies-x-fos-emerson-shoes-navy-white",
-    "price": 50,
-    "compareAt": 100,
+    "title": "Etnies Kingpin WT Shoes - Black/Black",
+    "url": "https://shop.ccs.com/products/etnies-kingpin-wt-shoes-black-black",
+    "price": 45,
+    "compareAt": 90,
     "currency": "USD",
-    "usd": 50,
-    "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/7630680880260-1-1.jpg?v=1785430940",
+    "usd": 45,
+    "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/7630680882479-1.jpg?v=1784771495",
+    "vendor": "Etnies",
+    "checkedAt": "2026-12-30"
+   },
+   {
+    "retailer": "etnies",
+    "title": "Kingpin WT",
+    "url": "https://www.etnies.com/products/kingpin-wt-white-black-4101000610-110",
+    "price": 89.95,
+    "compareAt": null,
+    "currency": "USD",
+    "usd": 89.95,
+    "image": "https://cdn.shopify.com/s/files/1/0513/0174/4799/files/Elastic_20origin-FW26_20-_20KINGPIN_20WT_20-_20WHITE-BLACK_20-_20110_20-_204101000610.webp?v=1783582935",
+    "vendor": "etnies",
+    "checkedAt": "2026-12-30"
+   }
+  ]
+ },
+ {
+  "slug": "etnies-locut-black-white",
+  "name": "etnies Locut Skate Shoes - Black/White",
+  "brand": "Etnies",
+  "category": "shoes",
+  "image": "https://cdn.shopify.com/s/files/1/0513/0174/4799/files/FA25-LOCUT-BLACK-WHITE-976-4101000507_1.webp?v=1772473348",
+  "currency": "USD",
+  "market": "UK",
+  "match": "model",
+  "offers": [
+   {
+    "retailer": "etnies",
+    "title": "Locut",
+    "url": "https://www.etnies.com/products/locut-black-white-4101000507-976",
+    "price": 62.99,
+    "compareAt": 89.99,
+    "currency": "USD",
+    "usd": 62.99,
+    "image": "https://cdn.shopify.com/s/files/1/0513/0174/4799/files/FA25-LOCUT-BLACK-WHITE-976-4101000507_1.webp?v=1772473348",
     "vendor": "Etnies",
     "checkedAt": "2026-12-30"
    },
    {
     "retailer": "routeone",
-    "title": "etnies x Fos Emerson Skate Shoes - Navy/White",
-    "url": "https://www.routeone.co.uk/products/etnies-x-fos-emerson-skate-shoes-navy-white-001194649",
+    "title": "etnies Locut Skate Shoes - Black/White",
+    "url": "https://www.routeone.co.uk/products/etnies-locut-skate-shoes-black-white-001196372",
+    "price": 49.95,
+    "compareAt": 76.95,
+    "currency": "GBP",
+    "usd": 63.74,
+    "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001196372.jpg?v=1789481328",
+    "vendor": "Etnies",
+    "checkedAt": "2026-12-30"
+   }
+  ]
+ },
+ {
+  "slug": "etnies-loot-high-wr-brown-black",
+  "name": "Etnies Loot High WR Shoes - Brown/Black",
+  "brand": "Etnies",
+  "category": "shoes",
+  "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/7630680886521-1.jpg?v=1790299195",
+  "currency": "USD",
+  "market": "US",
+  "match": "model",
+  "offers": [
+   {
+    "retailer": "ccs",
+    "title": "Etnies Loot High WR Shoes - Brown/Black",
+    "url": "https://shop.ccs.com/products/etnies-loot-high-wr-shoes-brown-black",
+    "price": 84,
+    "compareAt": 120,
+    "currency": "USD",
+    "usd": 84,
+    "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/7630680886521-1.jpg?v=1790299195",
+    "vendor": "Etnies",
+    "checkedAt": "2026-12-30"
+   },
+   {
+    "retailer": "etnies",
+    "title": "Loot High WR",
+    "url": "https://www.etnies.com/products/loot-high-wr-black-dark-grey-4101000592-560",
+    "price": 119.95,
+    "compareAt": null,
+    "currency": "USD",
+    "usd": 119.95,
+    "image": "https://cdn.shopify.com/s/files/1/0513/0174/4799/files/Elastic_20origin-FW26_20-_20LOOT_20HI_20WR_20-_20BLACK-DARK_20GREY_20-_20560_20-_204101000592-2.webp?v=1789447633",
+    "vendor": "etnies",
+    "checkedAt": "2026-12-30"
+   }
+  ]
+ },
+ {
+  "slug": "etnies-marana-og-tan",
+  "name": "etnies Marana OG Skate Shoes - Tan",
+  "brand": "Etnies",
+  "category": "shoes",
+  "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001192712.jpg?v=1781193720",
+  "currency": "GBP",
+  "market": "UK",
+  "match": "model",
+  "offers": [
+   {
+    "retailer": "routeone",
+    "title": "etnies Marana OG Skate Shoes - Tan",
+    "url": "https://www.routeone.co.uk/products/etnies-marana-og-skate-shoes-tan-001192712",
+    "price": 54.95,
+    "compareAt": 76.95,
+    "currency": "GBP",
+    "usd": 70.12,
+    "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001192712.jpg?v=1781193720",
+    "vendor": "Etnies",
+    "checkedAt": "2026-12-30"
+   },
+   {
+    "retailer": "etnies",
+    "title": "Marana OG",
+    "url": "https://www.etnies.com/products/marana-og-black-white-4101000487-976",
+    "price": 79.99,
+    "compareAt": 99.99,
+    "currency": "USD",
+    "usd": 79.99,
+    "image": "https://cdn.shopify.com/s/files/1/0513/0174/4799/files/SU26-MARANAOG-BLACK-WHITE-976-4101000487.webp?v=1772473687",
+    "vendor": "Etnies",
+    "checkedAt": "2026-12-30"
+   }
+  ]
+ },
+ {
+  "slug": "etnies-sal-23-tan-gum",
+  "name": "Etnies Sal 23 Shoes - Tan/Gum",
+  "brand": "Etnies",
+  "category": "shoes",
+  "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/7630680887719-1.jpg?v=1790299284",
+  "currency": "USD",
+  "market": "US",
+  "match": "model",
+  "offers": [
+   {
+    "retailer": "ccs",
+    "title": "Etnies Sal 23 Shoes - Tan/Gum",
+    "url": "https://shop.ccs.com/products/etnies-sal-23-shoes-tan-gum",
+    "price": 66.5,
+    "compareAt": 95,
+    "currency": "USD",
+    "usd": 66.5,
+    "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/7630680887719-1.jpg?v=1790299284",
+    "vendor": "Etnies",
+    "checkedAt": "2026-12-30"
+   },
+   {
+    "retailer": "etnies",
+    "title": "Sal 23",
+    "url": "https://www.etnies.com/products/sal-23-black-4102000155-001",
+    "price": 69.99,
+    "compareAt": 99.99,
+    "currency": "USD",
+    "usd": 69.99,
+    "image": "https://cdn.shopify.com/s/files/1/0513/0174/4799/files/4102000155-001-S-001_e23cc093-0eb1-4046-a3e3-ffd1e6ff29ea.webp?v=1772471383",
+    "vendor": "Etnies",
+    "checkedAt": "2026-12-30"
+   }
+  ]
+ },
+ {
+  "slug": "etnies-scam-white-white",
+  "name": "etnies Scam Skate Shoes - White/White",
+  "brand": "Etnies",
+  "category": "shoes",
+  "image": "https://cdn.shopify.com/s/files/1/0513/0174/4799/files/SCAM-1_d5980c63-712e-4085-96db-1133baf56c4e.webp?v=1772468845",
+  "currency": "USD",
+  "market": "UK",
+  "match": "model",
+  "offers": [
+   {
+    "retailer": "etnies",
+    "title": "Scam",
+    "url": "https://www.etnies.com/products/scam-white-white-4101000334-102",
+    "price": 47.99,
+    "compareAt": 79.99,
+    "currency": "USD",
+    "usd": 47.99,
+    "image": "https://cdn.shopify.com/s/files/1/0513/0174/4799/files/SCAM-1_d5980c63-712e-4085-96db-1133baf56c4e.webp?v=1772468845",
+    "vendor": "Etnies",
+    "checkedAt": "2026-12-30"
+   },
+   {
+    "retailer": "routeone",
+    "title": "etnies Scam Skate Shoes - White/White",
+    "url": "https://www.routeone.co.uk/products/etnies-scam-skate-shoes-white-white-001187335",
+    "price": 39.95,
+    "compareAt": 67.95,
+    "currency": "GBP",
+    "usd": 50.98,
+    "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001187335.jpg?v=1762779142",
+    "vendor": "Etnies",
+    "checkedAt": "2026-12-30"
+   }
+  ]
+ },
+ {
+  "slug": "etnies-snake-white-navy",
+  "name": "Etnies Snake Skate Shoes - White/Navy",
+  "brand": "Etnies",
+  "category": "shoes",
+  "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001181528.jpg?v=1744300232",
+  "currency": "GBP",
+  "market": "UK",
+  "match": "model",
+  "offers": [
+   {
+    "retailer": "routeone",
+    "title": "Etnies Snake Skate Shoes - White/Navy",
+    "url": "https://www.routeone.co.uk/products/etnies-snake-skate-shoes-white-navy-001181528",
+    "price": 39.95,
+    "compareAt": 67.95,
+    "currency": "GBP",
+    "usd": 50.98,
+    "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001181528.jpg?v=1744300232",
+    "vendor": "Etnies",
+    "checkedAt": "2026-12-30"
+   },
+   {
+    "retailer": "etnies",
+    "title": "Snake",
+    "url": "https://www.etnies.com/products/snake-dark-grey-4101000581-021",
+    "price": 58.99,
+    "compareAt": 84.99,
+    "currency": "USD",
+    "usd": 58.99,
+    "image": "https://cdn.shopify.com/s/files/1/0513/0174/4799/files/4101000581-021-S-001copie.webp?v=1772471146",
+    "vendor": "Etnies",
+    "checkedAt": "2026-12-30"
+   }
+  ]
+ },
+ {
+  "slug": "etnies-andy-anderson-locut-white-green",
+  "name": "etnies x Andy Anderson Locut Skate Shoes - White/Green",
+  "brand": "Etnies",
+  "category": "shoes",
+  "image": "https://cdn.shopify.com/s/files/1/0513/0174/4799/files/Elastic_20origin-FW26_20-_20LOCUT_20X_20ANDY_20ANDERSON_20-_20WHITE-GREEN_20-_20167_20-_204107000638.webp?v=1789448237",
+  "currency": "USD",
+  "market": "UK",
+  "match": "model",
+  "offers": [
+   {
+    "retailer": "etnies",
+    "title": "Locut X Andy Anderson",
+    "url": "https://www.etnies.com/products/locut-x-andy-anderson-white-green-4107000638-167",
+    "price": 94.95,
+    "compareAt": null,
+    "currency": "USD",
+    "usd": 94.95,
+    "image": "https://cdn.shopify.com/s/files/1/0513/0174/4799/files/Elastic_20origin-FW26_20-_20LOCUT_20X_20ANDY_20ANDERSON_20-_20WHITE-GREEN_20-_20167_20-_204107000638.webp?v=1789448237",
+    "vendor": "etnies",
+    "checkedAt": "2026-12-30"
+   },
+   {
+    "retailer": "routeone",
+    "title": "etnies x Andy Anderson Locut Skate Shoes - White/Green",
+    "url": "https://www.routeone.co.uk/products/etnies-x-andy-anderson-locut-skate-shoes-white-green-001194654",
     "price": 74.95,
     "compareAt": null,
     "currency": "GBP",
     "usd": 95.64,
-    "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001194649.jpg?v=1787906576",
+    "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001194654.jpg?v=1796139526",
     "vendor": "Etnies",
+    "checkedAt": "2026-12-30"
+   }
+  ]
+ },
+ {
+  "slug": "etnies-wild-emerson-tan-green",
+  "name": "Etnies x Skate Wild Emerson Shoes - Tan/Green",
+  "brand": "Etnies",
+  "category": "shoes",
+  "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/7630680880420-1.jpg?v=1785341408",
+  "currency": "USD",
+  "market": "US",
+  "match": "model",
+  "offers": [
+   {
+    "retailer": "ccs",
+    "title": "Etnies x Skate Wild Emerson Shoes - Tan/Green",
+    "url": "https://shop.ccs.com/products/etnies-x-skate-wild-emerson-shoes-tan-green",
+    "price": 50,
+    "compareAt": 100,
+    "currency": "USD",
+    "usd": 50,
+    "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/7630680880420-1.jpg?v=1785341408",
+    "vendor": "Etnies",
+    "checkedAt": "2026-12-30"
+   },
+   {
+    "retailer": "etnies",
+    "title": "Emerson X Skate Wild",
+    "url": "https://www.etnies.com/products/emerson-x-skate-wild-tan-green-4107000633-294",
+    "price": 99.95,
+    "compareAt": null,
+    "currency": "USD",
+    "usd": 99.95,
+    "image": "https://cdn.shopify.com/s/files/1/0513/0174/4799/files/Elastic_20origin-FW26_20-_20EMERSON_20X_20SKATE_20WILD_20-_20TAN-GREEN_201_20-_20294_20-_204107000633-1.webp?v=1786505479",
+    "vendor": "etnies",
     "checkedAt": "2026-12-30"
    }
   ]
@@ -3647,6 +4627,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/7630680887030-1.jpg?v=1785197512",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -3682,6 +4663,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/8433975448973-1.jpg?v=1794028185",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -3717,6 +4699,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/8433975449055-1.jpg?v=1792686654",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -3752,6 +4735,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/8433975413148-1.jpg?v=1776923504",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -3787,6 +4771,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/8433975449031-1.jpg?v=1792686776",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -3822,6 +4807,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/9357594306324-1.jpg?v=1790216119",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -3857,6 +4843,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/9357594306355-1.jpg?v=1790649965",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -3892,6 +4879,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/9357594308809-1.jpg?v=1790216376",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -3927,6 +4915,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/9357594308274-1.jpg?v=1787113849",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -3962,6 +4951,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001189993.jpg?v=1773415325",
   "currency": "GBP",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "routeone",
@@ -3997,6 +4987,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/9357594306287-1.jpg?v=1790216538",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -4032,6 +5023,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/9357594308762-1.jpg?v=1790216669",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -4067,6 +5059,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001195786.jpg?v=1783093701",
   "currency": "GBP",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "routeone",
@@ -4102,6 +5095,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001195789.jpg?v=1783093855",
   "currency": "GBP",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "routeone",
@@ -4137,6 +5131,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/194604550532-1.jpg?v=1787889362",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -4172,6 +5167,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/194604560685-1.jpg?v=1788031202",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -4207,6 +5203,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/194604531340-1.jpg?v=1775087996",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -4242,6 +5239,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/194604562627-1.jpg?v=1782368302",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -4277,6 +5275,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/194604561224-1.jpg?v=1782368303",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -4312,6 +5311,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/194604568094-1.jpg?v=1787889468",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -4347,6 +5347,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/194604567912-1.jpg?v=1788031414",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -4382,6 +5383,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/194604562948-1.jpg?v=1782368304",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -4417,6 +5419,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001199053.jpg?v=1797957205",
   "currency": "GBP",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "routeone",
@@ -4452,6 +5455,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001199060.jpg?v=1797957502",
   "currency": "GBP",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "routeone",
@@ -4487,6 +5491,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001199058.jpg?v=1797957437",
   "currency": "GBP",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "routeone",
@@ -4522,6 +5527,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/196377306613-1.jpg?v=1790045983",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -4557,6 +5563,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/196377305418-1.jpg?v=1787020736",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -4592,6 +5599,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/196377317350-1.jpg?v=1793931112",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -4627,6 +5635,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/196377306675-1.jpg?v=1790046230",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -4662,6 +5671,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/196377305531-1.jpg?v=1787020858",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -4697,6 +5707,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/196377307894-1.jpg?v=1779733862",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -4732,6 +5743,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/196377307696-1.jpg?v=1779345300",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -4767,6 +5779,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/196377306910-1.jpg?v=1787021360",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -4802,6 +5815,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/196377313260-1.jpg?v=1793932019",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -4837,6 +5851,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/196377317176-1.jpg?v=1793943379",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -4872,6 +5887,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/196377299588-1.jpg?v=1787111105",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -4907,6 +5923,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/196377305173-1.jpg?v=1787021604",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -4942,6 +5959,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/196377306736-1.jpg?v=1787021934",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -4977,6 +5995,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/196377305296-1.jpg?v=1787022142",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -5012,6 +6031,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/196377305357-1.jpg?v=1787022173",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -5047,6 +6067,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/196377331578-1.jpg?v=1794439919",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -5082,6 +6103,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/196377331448-1.jpg?v=1794440023",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -5117,6 +6139,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/196377331509-1.jpg?v=1794440079",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -5152,6 +6175,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/196377331981-1.jpg?v=1794440772",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -5187,6 +6211,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/196377310986-1.jpg?v=1785969658",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -5222,6 +6247,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/196377320077-1.jpg?v=1790611338",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -5257,6 +6283,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/196377319897-1.jpg?v=1790611433",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -5292,6 +6319,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/196377320015-1.jpg?v=1790611528",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -5327,6 +6355,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/196377319804-1.jpg?v=1790299327",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -5362,6 +6391,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/196377319958-1.jpg?v=1790611584",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -5397,6 +6427,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/196377319835-1.jpg?v=1790611633",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -5432,6 +6463,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/196377320251-1.jpg?v=1790611679",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -5467,6 +6499,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/196377320190-1.jpg?v=1790611725",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -5502,6 +6535,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0712/3609/2196/files/stage-11-hollow-motorhead-independent-skateboard-truck-skatetilldeathcom-skatetilldeathcom-6518012.webp?v=1763818894",
   "currency": "EUR",
   "market": "UK",
+  "match": "exact",
   "offers": [
    {
     "retailer": "skatetilldeath",
@@ -5537,6 +6571,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/810167712681-1.jpg?v=1777877402",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -5572,6 +6607,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001194299.jpg?v=1789460256",
   "currency": "GBP",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "routeone",
@@ -5607,6 +6643,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001194300.jpg?v=1789460270",
   "currency": "GBP",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "routeone",
@@ -5642,6 +6679,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/810167712858-1.jpg?v=1774281696",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -5677,6 +6715,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/888560390225-1.jpg?v=1785517170",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -5712,6 +6751,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001184279_26268b21-04b1-4637-8e6f-7a48d7d1c45c.jpg?v=1787832200",
   "currency": "GBP",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "routeone",
@@ -5747,6 +6787,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/888560395336-1.jpg?v=1783038769",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -5782,6 +6823,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/888560390263-1.jpg?v=1785804055",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -5817,6 +6859,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001200165_9af3e587-112d-43bf-a0fe-feff04b34c01.jpg?v=1797261628",
   "currency": "GBP",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "routeone",
@@ -5852,6 +6895,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001190938.jpg?v=1770396752",
   "currency": "GBP",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "routeone",
@@ -5887,6 +6931,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/products/001114975.jpg?v=1732855824",
   "currency": "GBP",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "routeone",
@@ -5922,6 +6967,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001171134.jpg?v=1734917640",
   "currency": "GBP",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "routeone",
@@ -5957,6 +7003,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/8721033309565-1.jpg?v=1727407593",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -5992,6 +7039,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/BQ956D9-1.jpg?v=1792776226",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -6027,6 +7075,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001196498.jpg?v=1792756430",
   "currency": "GBP",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "routeone",
@@ -6062,6 +7111,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001196501.jpg?v=1792756781",
   "currency": "GBP",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "routeone",
@@ -6097,6 +7147,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/199063218788-1.jpg?v=1785946674",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -6132,6 +7183,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/199063222136-1.jpg?v=1785971073",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -6167,6 +7219,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/199063226851-1.jpg?v=1785946585",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -6202,6 +7255,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/AF1-Navy-1.jpg?v=1794249110",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -6237,6 +7291,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/AF1-YUTO-1.jpg?v=1788886909",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -6272,6 +7327,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198729215451-1.jpg?v=1769400206",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -6307,6 +7363,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198959876033-1.jpg?v=1788579299",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -6342,6 +7399,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198965818089-1.png?v=1796777469",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -6377,6 +7435,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001119101.jpg?v=1753450918",
   "currency": "GBP",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "routeone",
@@ -6412,6 +7471,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198959316614-1.jpg?v=1786669234",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -6447,6 +7507,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198966638877-1.jpg?v=1792001650",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -6482,6 +7543,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001199111_888ea03e-19fa-4acf-b84d-9ccc2b06bcaa.jpg?v=1796316531",
   "currency": "GBP",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "routeone",
@@ -6517,6 +7579,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001178464.jpg?v=1736179605",
   "currency": "GBP",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "routeone",
@@ -6552,6 +7615,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001178465.jpg?v=1736179743",
   "currency": "GBP",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "routeone",
@@ -6587,6 +7651,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198959303744-1.jpg?v=1788579335",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -6622,6 +7687,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198966660496-1.jpg?v=1790216044",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -6657,6 +7723,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198960942574-1.jpg?v=1785515255",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -6692,6 +7759,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198728465338-1.jpg?v=1772231430",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -6727,6 +7795,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198959066748-1.jpg?v=1785372228",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -6762,6 +7831,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001197890.jpg?v=1790174490",
   "currency": "GBP",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "routeone",
@@ -6797,6 +7867,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198965626448-1.jpg?v=1792458103",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -6832,6 +7903,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198960945537-1.jpg?v=1785515286",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -6867,6 +7939,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198959765603-1.jpg?v=1786669330",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -6902,6 +7975,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001197945.jpg?v=1795787887",
   "currency": "GBP",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "routeone",
@@ -6937,6 +8011,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198966646445-1.jpg?v=1794635997",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -6972,6 +8047,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198959288508-1.jpg?v=1788580061",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -7007,6 +8083,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001163725.jpg?v=1734468332",
   "currency": "GBP",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "routeone",
@@ -7042,6 +8119,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001186583.jpg?v=1761669067",
   "currency": "GBP",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "routeone",
@@ -7077,6 +8155,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001198408.jpg?v=1789745012",
   "currency": "GBP",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "routeone",
@@ -7112,6 +8191,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198964774928-1.jpg?v=1786669266",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -7147,6 +8227,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198959289086-1.jpg?v=1786669298",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -7182,6 +8263,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001198409.jpg?v=1789052884",
   "currency": "GBP",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "routeone",
@@ -7217,6 +8299,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/197812228545-1.jpg?v=1793122776",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -7252,6 +8335,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/197812257132-1.jpg?v=1793122932",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -7287,6 +8371,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/197812238247-1.jpg?v=1786493332",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -7322,6 +8407,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/193172671359-1.jpg?v=1788395796",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -7357,6 +8443,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/products/193172078295-1.jpg?v=1615006903",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -7392,6 +8479,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/193172689804-1.jpg?v=1798088626",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -7427,6 +8515,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/193172689774-1.jpg?v=1797058759",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -7462,6 +8551,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/810199208688-1.jpg?v=1782786080",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -7497,6 +8587,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/BQ6C25E-1.jpg?v=1771571020",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -7532,6 +8623,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/827059463651-1.jpg?v=1785947025",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -7567,6 +8659,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/8433975454455-1.jpg?v=1794028390",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -7602,6 +8695,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/8433975454424-1.jpg?v=1792688097",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -7637,6 +8731,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/5063623031191-1.jpg?v=1791015069",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -7672,6 +8767,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/5063623015511-1.jpg?v=1767067539",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -7707,6 +8803,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/5063623023899-1.jpg?v=1777261219",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -7742,6 +8839,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0712/3609/2196/files/powell-peralta-andy-anderson-skull-skate-t-shirt-old-gold-powell-peralta-skatetilldeathcom-5861412.jpg?v=1774094290",
   "currency": "EUR",
   "market": "UK",
+  "match": "exact",
   "offers": [
    {
     "retailer": "skatetilldeath",
@@ -7777,6 +8875,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0712/3609/2196/products/powell-peralta-ripper-t-shirt-white-powell-peralta-skatetilldeathcom-359430.jpg?v=1707468504",
   "currency": "EUR",
   "market": "UK",
+  "match": "exact",
   "offers": [
    {
     "retailer": "skatetilldeath",
@@ -7812,6 +8911,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0712/3609/2196/files/t-shirt-powell-peralta-steve-caballero-street-dragon-white-powell-peralta-skatetilldeathcom-194509.jpg?v=1713591811",
   "currency": "EUR",
   "market": "UK",
+  "match": "exact",
   "offers": [
    {
     "retailer": "skatetilldeath",
@@ -7847,6 +8947,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/products/aq00960-1.jpg?v=1626821713",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -7882,6 +8983,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/products/845584050153-1.jpg?v=1621443583",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -7917,6 +9019,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/products/powell-peralta-g-bones-skateboard-wheels-64mm-97a-2-white.jpg?v=1621806941",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -7952,6 +9055,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0712/3609/2196/products/t-shirt-powell-peralta-ripper-navy-328096.jpg?v=1695207601",
   "currency": "EUR",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "skatetilldeath",
@@ -7987,6 +9091,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/products/842357172869-1-new.jpg?v=1685145956",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -8022,6 +9127,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/845584078843-1.jpg?v=1785371990",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -8057,6 +9163,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/840398200008-1.jpg?v=1785372041",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -8092,6 +9199,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/BQ93E8B-1.jpg?v=1763825082",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -8127,6 +9235,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0712/3609/2196/products/t-shirt-powell-peraltawinged-ripper-navy-264232.jpg?v=1695207604",
   "currency": "EUR",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "skatetilldeath",
@@ -8155,6 +9264,402 @@
   ]
  },
  {
+  "slug": "primitive-core-logo-pack-white",
+  "name": "Primitive Core Logo 3 Pack Of Socks - White",
+  "brand": "Primitive",
+  "category": "socks",
+  "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/194942407451-1.jpg?v=1785199560",
+  "currency": "USD",
+  "market": "US",
+  "match": "model",
+  "offers": [
+   {
+    "retailer": "ccs",
+    "title": "Primitive Core Logo 3 Pack Of Socks - White",
+    "url": "https://shop.ccs.com/products/primitive-core-logo-3-pack-of-socks-white",
+    "price": 19.95,
+    "compareAt": 20,
+    "currency": "USD",
+    "usd": 19.95,
+    "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/194942407451-1.jpg?v=1785199560",
+    "vendor": "Primitive",
+    "checkedAt": "2026-12-30"
+   },
+   {
+    "retailer": "primitive",
+    "title": "Core Logo 3 Pack Socks",
+    "url": "https://www.primitiveskate.com/products/core-logo-3-pack-socks",
+    "price": 19.99,
+    "compareAt": null,
+    "currency": "USD",
+    "usd": 19.99,
+    "image": "https://cdn.shopify.com/s/files/1/0342/5665/files/PA326S03-3PKLOGOSOCKS-BLACK-DIRTYP.jpg?v=1786890643",
+    "vendor": "- Primitive",
+    "checkedAt": "2026-12-30"
+   }
+  ]
+ },
+ {
+  "slug": "primitive-dirty-craft-cream",
+  "name": "Primitive Dirty P Craft T-Shirt - Cream",
+  "brand": "Primitive",
+  "category": "tshirts",
+  "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/194942423826-1.jpg?v=1795481586",
+  "currency": "USD",
+  "market": "US",
+  "match": "model",
+  "offers": [
+   {
+    "retailer": "ccs",
+    "title": "Primitive Dirty P Craft T-Shirt - Cream",
+    "url": "https://shop.ccs.com/products/primitive-dirty-p-craft-t-shirt-cream",
+    "price": 33.95,
+    "compareAt": 34,
+    "currency": "USD",
+    "usd": 33.95,
+    "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/194942423826-1.jpg?v=1795481586",
+    "vendor": "Primitive",
+    "checkedAt": "2026-12-30"
+   },
+   {
+    "retailer": "primitive",
+    "title": "Dirty P Craft Tee",
+    "url": "https://www.primitiveskate.com/products/dirty-p-craft-tee",
+    "price": 33.99,
+    "compareAt": null,
+    "currency": "USD",
+    "usd": 33.99,
+    "image": "https://cdn.shopify.com/s/files/1/0342/5665/files/PAPH02603dirtypcraftteecream.jpg?v=1795133852",
+    "vendor": "- Primitive",
+    "checkedAt": "2026-12-30"
+   }
+  ]
+ },
+ {
+  "slug": "primitive-mcclung-remy",
+  "name": "Primitive McClung Remy Skateboard Deck - 8.5\"",
+  "brand": "Primitive",
+  "category": "decks",
+  "image": "https://cdn.shopify.com/s/files/1/0342/5665/files/PS26W0072_McCLUNG-REMY-DECK.jpg?v=1794017214",
+  "currency": "USD",
+  "market": "UK",
+  "match": "model",
+  "offers": [
+   {
+    "retailer": "primitive",
+    "title": "REMY McCLUNG DECK - 8.5\"",
+    "url": "https://www.primitiveskate.com/products/remy-mcclung-deck",
+    "price": 70,
+    "compareAt": null,
+    "currency": "USD",
+    "usd": 70,
+    "image": "https://cdn.shopify.com/s/files/1/0342/5665/files/PS26W0072_McCLUNG-REMY-DECK.jpg?v=1794017214",
+    "vendor": "- Primitive",
+    "checkedAt": "2026-12-30"
+   },
+   {
+    "retailer": "routeone",
+    "title": "Primitive McClung Remy Skateboard Deck - 8.5\"",
+    "url": "https://www.routeone.co.uk/products/primitive-mcclung-remy-skateboard-deck-8-5-001199834",
+    "price": 79.95,
+    "compareAt": null,
+    "currency": "GBP",
+    "usd": 102.02,
+    "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001199834.jpg?v=1797265451",
+    "vendor": "Primitive",
+    "checkedAt": "2026-12-30"
+   }
+  ]
+ },
+ {
+  "slug": "primitive-mcclung-stretch-navy-125",
+  "name": "Primitive Mcclung Stretch Skateboard Deck - Navy - 8.125\"",
+  "brand": "Primitive",
+  "category": "decks",
+  "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/BQ97CAD-1.jpg?v=1785199679",
+  "currency": "USD",
+  "market": "US",
+  "match": "model",
+  "offers": [
+   {
+    "retailer": "ccs",
+    "title": "Primitive Mcclung Stretch Skateboard Deck - Navy - 8.125\"",
+    "url": "https://shop.ccs.com/products/primitive-mcclung-stretch-skateboard-deck-navy-8-125",
+    "price": 66.95,
+    "compareAt": 67,
+    "currency": "USD",
+    "usd": 66.95,
+    "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/BQ97CAD-1.jpg?v=1785199679",
+    "vendor": "Primitive",
+    "checkedAt": "2026-12-30"
+   },
+   {
+    "retailer": "primitive",
+    "title": "MCCLUNG STRETCH DECK - 8.125\"",
+    "url": "https://www.primitiveskate.com/products/mcclung-stretch-deck",
+    "price": 70,
+    "compareAt": null,
+    "currency": "USD",
+    "usd": 70,
+    "image": "https://cdn.shopify.com/s/files/1/0342/5665/files/PS26W0025-MCCLUNG-STRETCH-DECK.jpg?v=1784325827",
+    "vendor": "- Primitive",
+    "checkedAt": "2026-12-30"
+   }
+  ]
+ },
+ {
+  "slug": "primitive-outsider-black",
+  "name": "Primitive Outsider Beanie - Black",
+  "brand": "Primitive",
+  "category": "headwear",
+  "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/194942407369-1.jpg?v=1785341748",
+  "currency": "USD",
+  "market": "US",
+  "match": "model",
+  "offers": [
+   {
+    "retailer": "ccs",
+    "title": "Primitive Outsider Beanie - Black",
+    "url": "https://shop.ccs.com/products/primitive-outsider-beanie-black",
+    "price": 16.8,
+    "compareAt": 28,
+    "currency": "USD",
+    "usd": 16.8,
+    "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/194942407369-1.jpg?v=1785341748",
+    "vendor": "Primitive",
+    "checkedAt": "2026-12-30"
+   },
+   {
+    "retailer": "primitive",
+    "title": "OUTSIDER BEANIE",
+    "url": "https://www.primitiveskate.com/products/outsider-beanie",
+    "price": 31.99,
+    "compareAt": null,
+    "currency": "USD",
+    "usd": 31.99,
+    "image": "https://cdn.shopify.com/s/files/1/0342/5665/files/Primitive_Fall-26_Flats_Headware_0096_Front.jpg?v=1786994688",
+    "vendor": "- Primitive",
+    "checkedAt": "2026-12-30"
+   }
+  ]
+ },
+ {
+  "slug": "primitive-prey-denim-two-fer-black",
+  "name": "Primitive Prey Denim Two-Fer Jacket - Black",
+  "brand": "Primitive",
+  "category": "jackets",
+  "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/194942422546-1.jpg?v=1795237211",
+  "currency": "USD",
+  "market": "US",
+  "match": "model",
+  "offers": [
+   {
+    "retailer": "ccs",
+    "title": "Primitive Prey Denim Two-Fer Jacket - Black",
+    "url": "https://shop.ccs.com/products/primitive-prey-denim-two-fer-jacket-black",
+    "price": 119.95,
+    "compareAt": 120,
+    "currency": "USD",
+    "usd": 119.95,
+    "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/194942422546-1.jpg?v=1795237211",
+    "vendor": "Primitive",
+    "checkedAt": "2026-12-30"
+   },
+   {
+    "retailer": "primitive",
+    "title": "Prey Denim Two-Fer Jacket",
+    "url": "https://www.primitiveskate.com/products/prey-denim-two-fer-jacket",
+    "price": 119.99,
+    "compareAt": null,
+    "currency": "USD",
+    "usd": 119.99,
+    "image": "https://cdn.shopify.com/s/files/1/0342/5665/files/PA426163preydenimjacket1.jpg?v=1795135963",
+    "vendor": "- Primitive",
+    "checkedAt": "2026-12-30"
+   }
+  ]
+ },
+ {
+  "slug": "primitive-ribeiro-jaguar-spectra-25",
+  "name": "Primitive Ribeiro Jaguar Spectra Skateboard Deck - 8.25\"",
+  "brand": "Primitive",
+  "category": "decks",
+  "image": "https://cdn.shopify.com/s/files/1/0342/5665/files/PS26W0077_RIBEIRO-JAGUAR-SPECTRA-DECK.jpg?v=1794017860",
+  "currency": "USD",
+  "market": "UK",
+  "match": "model",
+  "offers": [
+   {
+    "retailer": "primitive",
+    "title": "Ribeiro Jaguar Spectra Deck - 8.25\"",
+    "url": "https://www.primitiveskate.com/products/ribeiro-jaguar-spectra-deck",
+    "price": 70,
+    "compareAt": null,
+    "currency": "USD",
+    "usd": 70,
+    "image": "https://cdn.shopify.com/s/files/1/0342/5665/files/PS26W0077_RIBEIRO-JAGUAR-SPECTRA-DECK.jpg?v=1794017860",
+    "vendor": "- Primitive",
+    "checkedAt": "2026-12-30"
+   },
+   {
+    "retailer": "routeone",
+    "title": "Primitive Ribeiro Jaguar Spectra Skateboard Deck - 8.25\"",
+    "url": "https://www.routeone.co.uk/products/primitive-ribeiro-jaguar-spectra-skateboard-deck-8-25-001199839",
+    "price": 79.95,
+    "compareAt": null,
+    "currency": "GBP",
+    "usd": 102.02,
+    "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001199839.jpg?v=1797265754",
+    "vendor": "Primitive",
+    "checkedAt": "2026-12-30"
+   }
+  ]
+ },
+ {
+  "slug": "primitive-rodriguez-abyss-125",
+  "name": "Primitive Rodriguez Abyss Skateboard Deck - 8.125\"",
+  "brand": "Primitive",
+  "category": "decks",
+  "image": "https://cdn.shopify.com/s/files/1/0342/5665/files/PS26W0008_RODRIGUEZ-ABYSS.jpg?v=1775674886",
+  "currency": "USD",
+  "market": "UK",
+  "match": "model",
+  "offers": [
+   {
+    "retailer": "primitive",
+    "title": "RODRIGUEZ ABYSS DECK - 8.125\"",
+    "url": "https://www.primitiveskate.com/products/rodriguez-abyss-deck",
+    "price": 70,
+    "compareAt": null,
+    "currency": "USD",
+    "usd": 70,
+    "image": "https://cdn.shopify.com/s/files/1/0342/5665/files/PS26W0008_RODRIGUEZ-ABYSS.jpg?v=1775674886",
+    "vendor": "- Primitive",
+    "checkedAt": "2026-12-30"
+   },
+   {
+    "retailer": "routeone",
+    "title": "Primitive Rodriguez Abyss Skateboard Deck - 8.125\"",
+    "url": "https://www.routeone.co.uk/products/primitive-rodriguez-abyss-skateboard-deck-8-125-001192289",
+    "price": 84.95,
+    "compareAt": null,
+    "currency": "GBP",
+    "usd": 108.4,
+    "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001192289.jpg?v=1777560822",
+    "vendor": "Primitive",
+    "checkedAt": "2026-12-30"
+   }
+  ]
+ },
+ {
+  "slug": "primitive-stadium-frame-snapback-navy",
+  "name": "Primitive Stadium A-Frame Snapback Hat - Navy",
+  "brand": "Primitive",
+  "category": "headwear",
+  "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/194942423352-1.jpg?v=1795156072",
+  "currency": "USD",
+  "market": "US",
+  "match": "model",
+  "offers": [
+   {
+    "retailer": "ccs",
+    "title": "Primitive Stadium A-Frame Snapback Hat - Navy",
+    "url": "https://shop.ccs.com/products/primitive-stadium-a-frame-snapback-hat-navy",
+    "price": 31.95,
+    "compareAt": 32,
+    "currency": "USD",
+    "usd": 31.95,
+    "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/194942423352-1.jpg?v=1795156072",
+    "vendor": "Primitive",
+    "checkedAt": "2026-12-30"
+   },
+   {
+    "retailer": "primitive",
+    "title": "Stadium A-Frame Snapback",
+    "url": "https://www.primitiveskate.com/products/stadium-a-frame-snapback",
+    "price": 31.99,
+    "compareAt": null,
+    "currency": "USD",
+    "usd": 31.99,
+    "image": "https://cdn.shopify.com/s/files/1/0342/5665/files/PA426H04Stadiumcream1.jpg?v=1795139984",
+    "vendor": "- Primitive",
+    "checkedAt": "2026-12-30"
+   }
+  ]
+ },
+ {
+  "slug": "primitive-striker-ii-tech-tan",
+  "name": "Primitive Striker II Tech Jacket - Tan",
+  "brand": "Primitive",
+  "category": "jackets",
+  "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/194942422591-1.jpg?v=1795237439",
+  "currency": "USD",
+  "market": "US",
+  "match": "model",
+  "offers": [
+   {
+    "retailer": "ccs",
+    "title": "Primitive Striker II Tech Jacket - Tan",
+    "url": "https://shop.ccs.com/products/primitive-striker-ii-tech-jacket-tan",
+    "price": 99.95,
+    "compareAt": 100,
+    "currency": "USD",
+    "usd": 99.95,
+    "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/194942422591-1.jpg?v=1795237439",
+    "vendor": "Primitive",
+    "checkedAt": "2026-12-30"
+   },
+   {
+    "retailer": "primitive",
+    "title": "Striker II Tech Jacket",
+    "url": "https://www.primitiveskate.com/products/striker-ii-tech-jacket",
+    "price": 99.99,
+    "compareAt": null,
+    "currency": "USD",
+    "usd": 99.99,
+    "image": "https://cdn.shopify.com/s/files/1/0342/5665/files/PA426165StrikerJacket1.jpg?v=1795135813",
+    "vendor": "- Primitive",
+    "checkedAt": "2026-12-30"
+   }
+  ]
+ },
+ {
+  "slug": "primitive-vianna-stretch",
+  "name": "Primitive Vianna Stretch Skateboard Deck - 8.5\"",
+  "brand": "Primitive",
+  "category": "decks",
+  "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001188029.jpg?v=1784108626",
+  "currency": "GBP",
+  "market": "UK",
+  "match": "model",
+  "offers": [
+   {
+    "retailer": "routeone",
+    "title": "Primitive Vianna Stretch Skateboard Deck - 8.5\"",
+    "url": "https://www.routeone.co.uk/products/primitive-vianna-stretch-skateboard-deck-8-5-001188029",
+    "price": 49.95,
+    "compareAt": 84.95,
+    "currency": "GBP",
+    "usd": 63.74,
+    "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001188029.jpg?v=1784108626",
+    "vendor": "Primitive",
+    "checkedAt": "2026-12-30"
+   },
+   {
+    "retailer": "primitive",
+    "title": "VIANNA STRETCH DECK - 8.5\"",
+    "url": "https://www.primitiveskate.com/products/vianna-stretch-deck",
+    "price": 70,
+    "compareAt": null,
+    "currency": "USD",
+    "usd": 70,
+    "image": "https://cdn.shopify.com/s/files/1/0342/5665/files/PS25W0044_VIANNA-STRETCH-DECK.jpg?v=1778526678",
+    "vendor": "- Primitive",
+    "checkedAt": "2026-12-30"
+   }
+  ]
+ },
+ {
   "slug": "quasi-star-white",
   "name": "Quasi 2 Star T-Shirt - White",
   "brand": "Quasi",
@@ -8162,6 +9667,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/BQ95885-1.jpg?v=1782520350",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -8197,6 +9703,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/BQ95879-1.jpg?v=1782520418",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -8232,6 +9739,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/BQ96667-1.jpg?v=1782506313",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -8267,6 +9775,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/BQ9BB82-1.jpg?v=1789798350",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -8302,6 +9811,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/BQ95897-1.jpg?v=1782520822",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -8337,6 +9847,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/BQ9BB87-1.jpg?v=1789798427",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -8372,6 +9883,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/BQ92B87-1.jpg?v=1773724860",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -8407,6 +9919,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/888560405325-1.jpg?v=1791440241",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -8442,6 +9955,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/193172689897-1.jpg?v=1798088854",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -8477,6 +9991,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/193172689880-1.jpg?v=1798088900",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -8512,6 +10027,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/193172671502-1.jpg?v=1788395988",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -8547,6 +10063,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/193172690299-1.jpg?v=1798089194",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -8582,6 +10099,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001196233.jpg?v=1787913173",
   "currency": "GBP",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "routeone",
@@ -8617,6 +10135,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/193172637218-1.jpg?v=1783987493",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -8652,6 +10171,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001196227.jpg?v=1787912678",
   "currency": "GBP",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "routeone",
@@ -8687,6 +10207,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/193172660018-1.jpg?v=1792540270",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -8722,6 +10243,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/193172671106-1.jpg?v=1789625868",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -8757,6 +10279,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/193172637317-1.jpg?v=1783987676",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -8792,6 +10315,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0712/3609/2196/products/santa-cruz-t-shirt-screaming-hand-black-986298.jpg?v=1695207501",
   "currency": "EUR",
   "market": "UK",
+  "match": "exact",
   "offers": [
    {
     "retailer": "skatetilldeath",
@@ -8827,6 +10351,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/193172671038-1.jpg?v=1789626277",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -8862,6 +10387,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/BQ98A29-1.jpg?v=1792017969",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -8897,6 +10423,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/BQ98A2E-1.jpg?v=1792017697",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -8932,6 +10459,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/BQ98A33-1.jpg?v=1792017991",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -8967,6 +10495,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/BQ98A38-1.jpg?v=1792018011",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -9002,6 +10531,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/BQ9CBD3-1.jpg?v=1791255020",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -9037,6 +10567,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/BQ9CBC9-1.jpg?v=1791255278",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -9072,6 +10603,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/BQ98C7A-1.jpg?v=1781337931",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -9107,6 +10639,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/BQ9CBDF-1.jpg?v=1791255424",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -9142,6 +10675,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/BQ98C95-1.jpg?v=1781337947",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -9177,6 +10711,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001196626.jpg?v=1793009290",
   "currency": "GBP",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "routeone",
@@ -9212,6 +10747,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/BQ9CBF6-1.jpg?v=1791256174",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -9247,6 +10783,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/888560387690-1.jpg?v=1785805989",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -9282,6 +10819,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/888560404977-1.jpg?v=1791440281",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -9317,6 +10855,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/888560399396-1.jpg?v=1794634333",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -9352,6 +10891,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/888560404922-1.jpg?v=1792000217",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -9387,6 +10927,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/888560410541-1.jpg?v=1794966904",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -9422,6 +10963,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/888560398115-1.jpg?v=1794872752",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -9457,6 +10999,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/888560402065-1.jpg?v=1786492768",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -9492,6 +11035,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/888560401969-1.jpg?v=1786492793",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -9527,6 +11071,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/190107681544-1.jpg?v=1790299498",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -9562,6 +11107,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/190107527903-1.jpg?v=1790299622",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -9597,6 +11143,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/190107528023-1.jpg?v=1783015934",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -9632,6 +11179,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/products/190107466394-1.jpg?v=1675474497",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -9667,6 +11215,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/190107680998-1.jpg?v=1790299963",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -9702,6 +11251,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/190107682428-1.jpg?v=1790300220",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -9737,6 +11287,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/190107682275-1.jpg?v=1790300390",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -9772,6 +11323,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/190107681100-1.jpg?v=1790300431",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -9807,6 +11359,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/010202000913-1.jpg?v=1787702124",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -9842,6 +11395,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/010202462544-1.jpg?v=1795478346",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -9877,6 +11431,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/010202461844-1.jpg?v=1795623197",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -9912,6 +11467,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/010202093526-1.jpg?v=1767656623",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -9947,6 +11503,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/010202461899-1.jpg?v=1795623309",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -9982,6 +11539,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/products/thrasher-sad-goat-beanie-grey-1.jpg?v=1615011449",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -10017,6 +11575,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0712/3609/2196/products/t-shirt-thrasher-skate-and-destroy-black-944658.jpg?v=1695207794",
   "currency": "EUR",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "skatetilldeath",
@@ -10052,6 +11611,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/products/thrasher-skate-and-destroy-t-shirt-white-1.jpg?v=1615011459",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -10087,6 +11647,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/010202461745-1.jpg?v=1795623483",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -10122,6 +11683,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/products/thrasher-skate-mag-t-shirt-black_2.jpg?v=1615011472",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -10157,6 +11719,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/products/thrasher-skate-mag-t-shirt-white-1_1.jpg?v=1615011478",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -10192,6 +11755,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/010202000661-1.jpg?v=1787702614",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -10227,6 +11791,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/010202001569-1.jpg?v=1787702730",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -10262,6 +11827,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/BQ97E7B-1.jpg?v=1777914885",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -10297,6 +11863,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/827059382754-1.jpg?v=1769708607",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -10332,6 +11899,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001192664.jpg?v=1785497443",
   "currency": "GBP",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "routeone",
@@ -10367,6 +11935,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001192666_28d5d881-3d65-453a-bb3d-85eaec7ade31.jpg?v=1793707874",
   "currency": "GBP",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "routeone",
@@ -10402,6 +11971,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198268799641-1.jpg?v=1784856649",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -10437,6 +12007,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198269066261-1.jpg?v=1786601625",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -10472,6 +12043,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198268619345-1.png?v=1784162602",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -10507,6 +12079,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198268619406-1.jpg?v=1784162628",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -10542,6 +12115,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001195648.jpg?v=1785505963",
   "currency": "GBP",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "routeone",
@@ -10577,6 +12151,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001198086.jpg?v=1794415820",
   "currency": "GBP",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "routeone",
@@ -10612,6 +12187,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198270135444-1.jpg?v=1791775608",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -10647,6 +12223,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001194517.jpg?v=1785498895",
   "currency": "GBP",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "routeone",
@@ -10682,6 +12259,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001189286.jpg?v=1767803242",
   "currency": "GBP",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "routeone",
@@ -10717,6 +12295,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/products/194901611172-1.jpg?v=1621491953",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -10752,6 +12331,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198266501840-1.jpg?v=1768351833",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -10787,6 +12367,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198266478616-1.jpg?v=1768351833",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -10822,6 +12403,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0274/4293/7933/files/001196856.jpg?v=1789658708",
   "currency": "GBP",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "routeone",
@@ -10857,6 +12439,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198266485553-1.jpg?v=1771894623",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -10892,6 +12475,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198268711278-1.jpg?v=1786601782",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -10927,6 +12511,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198268711032-1.jpg?v=1781337935",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -10962,6 +12547,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198268728009-1.jpg?v=1783988688",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -10997,6 +12583,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198268718031-1.jpg?v=1788221493",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -11032,6 +12619,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198266501178-1.jpg?v=1771826482",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -11067,6 +12655,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198270160774-1.jpg?v=1791775931",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -11102,6 +12691,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198270160620-1.jpg?v=1791775975",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -11137,6 +12727,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198270198913-1.jpg?v=1792266149",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -11172,6 +12763,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198270259256-1_f9038bff-9e37-4cc3-81a1-f82149f64888.jpg?v=1793839250",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -11207,6 +12799,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/198270197725-1.jpg?v=1792266304",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -11242,6 +12835,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/718910636126-1.jpg?v=1792033828",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -11277,6 +12871,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/718910636133-1.jpg?v=1792033873",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
@@ -11312,6 +12907,7 @@
   "image": "https://cdn.shopify.com/s/files/1/0519/1388/3831/files/718910636164-1.jpg?v=1792033919",
   "currency": "USD",
   "market": "US",
+  "match": "exact",
   "offers": [
    {
     "retailer": "ccs",
