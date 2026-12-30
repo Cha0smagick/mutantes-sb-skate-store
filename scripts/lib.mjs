@@ -232,5 +232,7 @@ export function saving(offers) {
   if (!offers || offers.length < 2) return null;
   const min = offers[0].price, max = offers[offers.length - 1].price;
   if (max <= min) return null;
-  return { amount: round2(max - min), pct: Math.round(((max - min) / max) * 100) };
+  const pct = Math.round(((max - min) / max) * 100);
+  if (pct < 1) return null; // diferencias de céntimos no son un ahorro que anunciar
+  return { amount: round2(max - min), pct };
 }
