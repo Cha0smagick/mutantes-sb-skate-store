@@ -160,6 +160,7 @@ ${body}
   </div>
 </footer>
 <script src="${rel}app.js" defer></script>
+<script type="text/javascript">var vglnk = {key: '8b661b82531195985354c42fd335ecf9'}; (function(d, t) {var s = d.createElement(t); s.type = 'text/javascript'; s.async = true; s.src = '//cdn.viglink.com/api/vglnk.js'; var r = d.getElementsByTagName(t)[0]; r.parentNode.insertBefore(s, r); }(document, 'script'));</script>
 </body>
 </html>
 `;
@@ -345,6 +346,7 @@ const legalCopy = {
 <li><strong>No vendemos nada.</strong> Somos un comparador independiente; el vendedor es la tienda.</li>
 <li><strong>El orden es por precio.</strong> Promocionamos primero lo barato, tenga o no programa de afiliado.</li>
 <li><strong>Identificador activo solo cuando lo hay.</strong> Si una tienda no tiene programa de afiliado, su enlace va directo a la tienda sin seguimiento.</li>
+<li><strong>Conversión automática con Sovrn Commerce.</strong> La web carga el script de Sovrn Commerce (VigLink), que convierte los enlaces de salida a tiendas asociadas en enlaces de afiliado.</li>
 </ul>
 <p>La tienda puede guardar una cookie de seguimiento cuando haces clic para atribuir la venta. Consulta la política de privacidad y cookies de cada tienda.</p>
 <p>¿Dudas? Abre una incidencia en <a href="${ISSUES}" rel="noopener">GitHub</a>.</p>`,
@@ -354,6 +356,8 @@ const legalCopy = {
       desc: "Qué datos usa Mutantes SB store: ninguno propio, sin cookies ni analítica.",
       html: `
 <p><strong>Mutantes SB store no recoge datos personales:</strong> no tiene formularios, ni cuentas, ni analítica, ni cookies propias.</p>
+<h2>Script de Sovrn Commerce</h2>
+<p>La web carga el script de Sovrn Commerce (VigLink) para convertir los enlaces de salida a tiendas asociadas en enlaces de afiliado. Ese script puede guardar cookies en tu navegador para atribuir la compra. Si lo bloqueas, la comparación de precios funciona igual.</p>
 <h2>Cuando haces clic en una tienda</h2>
 <p>La tienda de destino y, si la hay, su red de afiliados pueden usar cookies para atribuir la venta y medir la visita. Esas cookies se rigen por las políticas de cada tienda.</p>
 <h2>Imágenes y alojamiento</h2>
@@ -394,6 +398,7 @@ const legalCopy = {
 <li><strong>We sell nothing.</strong> We are an independent comparison site; the shop is the seller.</li>
 <li><strong>Price comes first.</strong> We show the cheapest offer first, whether or not it pays a commission.</li>
 <li><strong>Tracking only when it exists.</strong> If a shop has no affiliate programme, its link goes straight to the shop with no tracking.</li>
+<li><strong>Automatic conversion with Sovrn Commerce.</strong> The site loads the Sovrn Commerce (VigLink) script, which turns outbound links to partner shops into affiliate links.</li>
 </ul>
 <p>The shop may set a tracking cookie when you click to attribute the sale. Check each shop's privacy and cookie policy.</p>
 <p>Questions? Open an issue on <a href="${ISSUES}" rel="noopener">GitHub</a>.</p>`,
@@ -403,6 +408,8 @@ const legalCopy = {
       desc: "What data Mutantes SB store uses: none of its own, no cookies, no analytics.",
       html: `
 <p><strong>Mutantes SB store collects no personal data:</strong> no forms, no accounts, no analytics and no first-party cookies.</p>
+<h2>Sovrn Commerce script</h2>
+<p>The site loads the Sovrn Commerce (VigLink) script, which turns outbound links to partner shops into affiliate links. That script may set cookies in your browser to attribute the purchase. If you block it, the price comparison still works.</p>
 <h2>When you click through to a shop</h2>
 <p>The destination shop and, where applicable, its affiliate network may use cookies to attribute the sale and measure the visit. Those cookies follow each shop's policy.</p>
 <h2>Images and hosting</h2>
