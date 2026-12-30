@@ -1,12 +1,189 @@
 [
-  { "id": "ccs", "platform": "shopify", "baseUrl": "https://shop.ccs.com", "currency": "USD", "enabled": true, "legalBasis": "robots.txt del storefront permite /products; catalogo publico products.json de Shopify" },
-  { "id": "routeone", "platform": "shopify", "baseUrl": "https://www.routeone.co.uk", "currency": "GBP", "enabled": true, "legalBasis": "robots.txt del storefront permite /products; catalogo publico products.json de Shopify" },
-  { "id": "skatetilldeath", "platform": "shopify", "baseUrl": "https://www.skatetilldeath.com", "currency": "EUR", "enabled": true, "legalBasis": "robots.txt del storefront permite /products; catalogo publico products.json de Shopify" },
-  { "id": "etnies", "platform": "shopify", "baseUrl": "https://www.etnies.com", "currency": "USD", "enabled": true, "legalBasis": "robots.txt del storefront permite /products; catalogo publico products.json de Shopify" },
-  { "id": "emerica", "platform": "shopify", "baseUrl": "https://www.emerica.com", "currency": "USD", "enabled": true, "legalBasis": "robots.txt del storefront permite /products; catalogo publico products.json de Shopify" },
-  { "id": "reebok", "platform": "shopify", "baseUrl": "https://www.reebok.com", "currency": "USD", "enabled": true, "legalBasis": "robots.txt del storefront permite /products; catalogo publico products.json de Shopify" },
-  { "id": "decathlon", "platform": "shopify", "baseUrl": "https://www.decathlon.com", "currency": "USD", "enabled": true, "legalBasis": "robots.txt del storefront permite /products; catalogo publico products.json de Shopify" },
-  { "id": "primitive", "platform": "shopify", "baseUrl": "https://www.primitiveskate.com", "currency": "USD", "enabled": true, "legalBasis": "robots.txt del storefront permite /products; catalogo publico products.json de Shopify" },
-  { "id": "phyzics", "platform": "shopify", "baseUrl": "https://phyzicsskateboards.com", "currency": "USD", "enabled": true, "legalBasis": "robots.txt del storefront permite /products; catalogo publico products.json de Shopify" },
-  { "id": "pizza", "platform": "shopify", "baseUrl": "https://pizzaskateboards.com", "currency": "USD", "enabled": true, "legalBasis": "robots.txt del storefront permite /products; catalogo publico products.json de Shopify" }
+  {
+    "id": "ccs",
+    "platform": "shopify",
+    "baseUrl": "https://shop.ccs.com",
+    "currency": "USD",
+    "enabled": true,
+    "legalBasis": "robots.txt del storefront permite /products; catalogo publico products.json de Shopify"
+  },
+  {
+    "id": "routeone",
+    "platform": "shopify",
+    "baseUrl": "https://www.routeone.co.uk",
+    "currency": "GBP",
+    "enabled": true,
+    "legalBasis": "robots.txt del storefront permite /products; catalogo publico products.json de Shopify"
+  },
+  {
+    "id": "skatetilldeath",
+    "platform": "shopify",
+    "baseUrl": "https://www.skatetilldeath.com",
+    "currency": "EUR",
+    "enabled": true,
+    "legalBasis": "robots.txt del storefront permite /products; catalogo publico products.json de Shopify"
+  },
+  {
+    "id": "etnies",
+    "platform": "shopify",
+    "baseUrl": "https://www.etnies.com",
+    "currency": "USD",
+    "enabled": true,
+    "legalBasis": "robots.txt del storefront permite /products; catalogo publico products.json de Shopify"
+  },
+  {
+    "id": "emerica",
+    "platform": "shopify",
+    "baseUrl": "https://www.emerica.com",
+    "currency": "USD",
+    "enabled": true,
+    "legalBasis": "robots.txt del storefront permite /products; catalogo publico products.json de Shopify"
+  },
+  {
+    "id": "reebok",
+    "platform": "shopify",
+    "baseUrl": "https://www.reebok.com",
+    "currency": "USD",
+    "enabled": true,
+    "legalBasis": "robots.txt del storefront permite /products; catalogo publico products.json de Shopify"
+  },
+  {
+    "id": "decathlon",
+    "platform": "shopify",
+    "baseUrl": "https://www.decathlon.com",
+    "currency": "USD",
+    "enabled": true,
+    "legalBasis": "robots.txt del storefront permite /products; catalogo publico products.json de Shopify"
+  },
+  {
+    "id": "primitive",
+    "platform": "shopify",
+    "baseUrl": "https://www.primitiveskate.com",
+    "currency": "USD",
+    "enabled": true,
+    "legalBasis": "robots.txt del storefront permite /products; catalogo publico products.json de Shopify"
+  },
+  {
+    "id": "phyzics",
+    "platform": "shopify",
+    "baseUrl": "https://phyzicsskateboards.com",
+    "currency": "USD",
+    "enabled": true,
+    "legalBasis": "robots.txt del storefront permite /products; catalogo publico products.json de Shopify"
+  },
+  {
+    "id": "pizza",
+    "platform": "shopify",
+    "baseUrl": "https://pizzaskateboards.com",
+    "currency": "USD",
+    "enabled": true,
+    "legalBasis": "robots.txt del storefront permite /products; catalogo publico products.json de Shopify"
+  },
+  {
+    "id": "allbirds",
+    "platform": "shopify",
+    "baseUrl": "https://www.allbirds.com",
+    "currency": "USD",
+    "enabled": true,
+    "legalBasis": "products.json publico de Shopify comprobado el 30-dic-2026; robots.txt del storefront"
+  },
+  {
+    "id": "bowflex",
+    "platform": "shopify",
+    "baseUrl": "https://www.bowflex.com",
+    "currency": "USD",
+    "enabled": false,
+    "legalBasis": "products.json publico de Shopify comprobado el 30-dic-2026; robots.txt del storefront",
+    "note": "precios 999999 en la tienda global (no utilizable)"
+  },
+  {
+    "id": "eddiebauer",
+    "platform": "shopify",
+    "baseUrl": "https://www.eddiebauer.com",
+    "currency": "USD",
+    "enabled": false,
+    "legalBasis": "products.json publico de Shopify comprobado el 30-dic-2026; robots.txt del storefront",
+    "note": "redirige a eddiebauer.com.co con precios COP; moneda no fiable"
+  },
+  {
+    "id": "edikted",
+    "platform": "shopify",
+    "baseUrl": "https://edikted.com",
+    "currency": "USD",
+    "enabled": true,
+    "legalBasis": "products.json publico de Shopify comprobado el 30-dic-2026; robots.txt del storefront"
+  },
+  {
+    "id": "everlane",
+    "platform": "shopify",
+    "baseUrl": "https://www.everlane.com",
+    "currency": "USD",
+    "enabled": true,
+    "legalBasis": "products.json publico de Shopify comprobado el 30-dic-2026; robots.txt del storefront"
+  },
+  {
+    "id": "forever21",
+    "platform": "shopify",
+    "baseUrl": "https://www.forever21.com",
+    "currency": "USD",
+    "enabled": true,
+    "legalBasis": "products.json publico de Shopify comprobado el 30-dic-2026; robots.txt del storefront"
+  },
+  {
+    "id": "gymshark",
+    "platform": "shopify",
+    "baseUrl": "https://www.gymshark.com",
+    "currency": "USD",
+    "enabled": false,
+    "legalBasis": "products.json publico de Shopify comprobado el 30-dic-2026; robots.txt del storefront",
+    "note": "products.json bloqueado (403) desde navegador y fetch local"
+  },
+  {
+    "id": "horizonfitness",
+    "platform": "shopify",
+    "baseUrl": "https://www.horizonfitness.com",
+    "currency": "USD",
+    "enabled": true,
+    "legalBasis": "products.json publico de Shopify comprobado el 30-dic-2026; robots.txt del storefront"
+  },
+  {
+    "id": "oneractive",
+    "platform": "shopify",
+    "baseUrl": "https://oneractive.com",
+    "currency": "USD",
+    "enabled": true,
+    "legalBasis": "products.json publico de Shopify comprobado el 30-dic-2026; robots.txt del storefront"
+  },
+  {
+    "id": "princesspolly",
+    "platform": "shopify",
+    "baseUrl": "https://us.princesspolly.com",
+    "currency": "USD",
+    "enabled": true,
+    "legalBasis": "products.json publico de Shopify comprobado el 30-dic-2026; robots.txt del storefront"
+  },
+  {
+    "id": "titanfitness",
+    "platform": "shopify",
+    "baseUrl": "https://www.titan.fitness",
+    "currency": "USD",
+    "enabled": true,
+    "legalBasis": "products.json publico de Shopify comprobado el 30-dic-2026; robots.txt del storefront"
+  },
+  {
+    "id": "xeroshoes",
+    "platform": "shopify",
+    "baseUrl": "https://xeroshoes.com",
+    "currency": "USD",
+    "enabled": true,
+    "legalBasis": "products.json publico de Shopify comprobado el 30-dic-2026; robots.txt del storefront"
+  },
+  {
+    "id": "firstphorm",
+    "platform": "shopify",
+    "baseUrl": "https://1stphorm.com",
+    "currency": "USD",
+    "enabled": true,
+    "legalBasis": "products.json publico de Shopify comprobado el 30-dic-2026; robots.txt del storefront"
+  }
 ]

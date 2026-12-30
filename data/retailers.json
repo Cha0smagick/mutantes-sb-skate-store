@@ -7,7 +7,10 @@
     "currency": "USD",
     "market": "US",
     "kind": "skate",
-    "affiliate": { "tag": "", "template": "" },
+    "affiliate": {
+      "tag": "",
+      "template": ""
+    },
     "program": {
       "found": true,
       "network": "FlexOffers",
@@ -27,7 +30,10 @@
     "currency": "GBP",
     "market": "UK",
     "kind": "skate",
-    "affiliate": { "tag": "", "template": "" },
+    "affiliate": {
+      "tag": "",
+      "template": ""
+    },
     "program": {
       "found": true,
       "network": "Sovrn Commerce",
@@ -47,7 +53,10 @@
     "currency": "EUR",
     "market": "EU",
     "kind": "skate",
-    "affiliate": { "tag": "", "template": "" },
+    "affiliate": {
+      "tag": "",
+      "template": ""
+    },
     "program": {
       "found": true,
       "network": "UpPromote (programa propio)",
@@ -67,7 +76,10 @@
     "currency": "USD",
     "market": "US",
     "kind": "skate",
-    "affiliate": { "tag": "", "template": "" },
+    "affiliate": {
+      "tag": "",
+      "template": ""
+    },
     "program": {
       "found": true,
       "network": "Shopify Collabs",
@@ -87,7 +99,10 @@
     "currency": "USD",
     "market": "US",
     "kind": "skate",
-    "affiliate": { "tag": "", "template": "" },
+    "affiliate": {
+      "tag": "",
+      "template": ""
+    },
     "program": {
       "found": true,
       "network": "Agregador (shopper.com)",
@@ -107,7 +122,10 @@
     "currency": "USD",
     "market": "US",
     "kind": "sport",
-    "affiliate": { "tag": "", "template": "" },
+    "affiliate": {
+      "tag": "",
+      "template": ""
+    },
     "program": {
       "found": true,
       "network": "Sovrn Commerce",
@@ -127,7 +145,10 @@
     "currency": "USD",
     "market": "US",
     "kind": "sport",
-    "affiliate": { "tag": "", "template": "" },
+    "affiliate": {
+      "tag": "",
+      "template": ""
+    },
     "program": {
       "found": true,
       "network": "Impact (CA) / Awin (UK)",
@@ -147,7 +168,10 @@
     "currency": "USD",
     "market": "US",
     "kind": "skate",
-    "affiliate": { "tag": "", "template": "" },
+    "affiliate": {
+      "tag": "",
+      "template": ""
+    },
     "program": {
       "found": true,
       "network": "FlexOffers (aviso: no disponible en su sistema)",
@@ -167,7 +191,10 @@
     "currency": "USD",
     "market": "US",
     "kind": "skate",
-    "affiliate": { "tag": "", "template": "" },
+    "affiliate": {
+      "tag": "",
+      "template": ""
+    },
     "program": {
       "found": true,
       "network": "Propio",
@@ -187,7 +214,10 @@
     "currency": "USD",
     "market": "US",
     "kind": "skate",
-    "affiliate": { "tag": "", "template": "" },
+    "affiliate": {
+      "tag": "",
+      "template": ""
+    },
     "program": {
       "found": true,
       "network": "UpPromote",
@@ -197,6 +227,305 @@
       "confirmed": false,
       "checkedAt": "2026-12-30",
       "note": "Registro UpPromote visto en buscador: 10% por venta referida."
+    }
+  },
+  {
+    "id": "allbirds",
+    "name": "Allbirds",
+    "url": "https://www.allbirds.com",
+    "country": "US",
+    "currency": "USD",
+    "market": "US",
+    "kind": "sport",
+    "affiliate": {
+      "tag": "",
+      "template": ""
+    },
+    "program": {
+      "found": true,
+      "network": "UpPromote",
+      "commission": "15%",
+      "cookieDays": 15,
+      "sourceUrl": "https://uppromote.com/affiliate-directory/allbirds/",
+      "confirmed": false,
+      "checkedAt": "2026-12-30",
+      "note": "Directorio UpPromote (nicho Shoes); no leido en la web oficial del programa."
+    }
+  },
+  {
+    "id": "bowflex",
+    "name": "Bowflex",
+    "url": "https://www.bowflex.com",
+    "country": "US",
+    "currency": "USD",
+    "market": "US",
+    "kind": "sport",
+    "affiliate": {
+      "tag": "",
+      "template": ""
+    },
+    "program": {
+      "found": true,
+      "network": "UpPromote",
+      "commission": "3%",
+      "cookieDays": 30,
+      "sourceUrl": "https://uppromote.com/affiliate-directory/bowflex/",
+      "confirmed": false,
+      "checkedAt": "2026-12-30",
+      "note": "Directorio UpPromote (nicho Fitness); no leido en la web oficial del programa."
+    }
+  },
+  {
+    "id": "eddiebauer",
+    "name": "Eddie Bauer",
+    "url": "https://www.eddiebauer.com",
+    "country": "US",
+    "currency": "USD",
+    "market": "US",
+    "kind": "fashion",
+    "affiliate": {
+      "tag": "",
+      "template": ""
+    },
+    "program": {
+      "found": true,
+      "network": "UpPromote",
+      "commission": "1% - 4%",
+      "cookieDays": 7,
+      "sourceUrl": "https://uppromote.com/affiliate-directory/eddie-bauer/",
+      "confirmed": false,
+      "checkedAt": "2026-12-30",
+      "note": "Directorio UpPromote (nicho Fashion); no leido en la web oficial del programa."
+    }
+  },
+  {
+    "id": "edikted",
+    "name": "Edikted",
+    "url": "https://edikted.com",
+    "country": "US",
+    "currency": "USD",
+    "market": "US",
+    "kind": "fashion",
+    "affiliate": {
+      "tag": "",
+      "template": ""
+    },
+    "program": {
+      "found": true,
+      "network": "UpPromote",
+      "commission": "10% - 15%",
+      "cookieDays": 30,
+      "sourceUrl": "https://uppromote.com/affiliate-directory/edikted/",
+      "confirmed": false,
+      "checkedAt": "2026-12-30",
+      "note": "Directorio UpPromote (nicho Fashion); no leido en la web oficial del programa."
+    }
+  },
+  {
+    "id": "everlane",
+    "name": "Everlane",
+    "url": "https://www.everlane.com",
+    "country": "US",
+    "currency": "USD",
+    "market": "US",
+    "kind": "fashion",
+    "affiliate": {
+      "tag": "",
+      "template": ""
+    },
+    "program": {
+      "found": true,
+      "network": "UpPromote",
+      "commission": "Up to 10%",
+      "cookieDays": 30,
+      "sourceUrl": "https://uppromote.com/affiliate-directory/everlane/",
+      "confirmed": false,
+      "checkedAt": "2026-12-30",
+      "note": "Directorio UpPromote (nicho Fashion); no leido en la web oficial del programa."
+    }
+  },
+  {
+    "id": "forever21",
+    "name": "Forever 21",
+    "url": "https://www.forever21.com",
+    "country": "US",
+    "currency": "USD",
+    "market": "US",
+    "kind": "fashion",
+    "affiliate": {
+      "tag": "",
+      "template": ""
+    },
+    "program": {
+      "found": true,
+      "network": "UpPromote",
+      "commission": "1% - 3%",
+      "cookieDays": 30,
+      "sourceUrl": "https://uppromote.com/affiliate-directory/forever-21/",
+      "confirmed": false,
+      "checkedAt": "2026-12-30",
+      "note": "Directorio UpPromote (nicho Fashion); no leido en la web oficial del programa."
+    }
+  },
+  {
+    "id": "gymshark",
+    "name": "Gymshark",
+    "url": "https://www.gymshark.com",
+    "country": "US",
+    "currency": "USD",
+    "market": "US",
+    "kind": "sport",
+    "affiliate": {
+      "tag": "",
+      "template": ""
+    },
+    "program": {
+      "found": true,
+      "network": "UpPromote",
+      "commission": "2% - 10%",
+      "cookieDays": 30,
+      "sourceUrl": "https://uppromote.com/affiliate-directory/gymshark/",
+      "confirmed": false,
+      "checkedAt": "2026-12-30",
+      "note": "Directorio UpPromote (nicho Fashion); no leido en la web oficial del programa."
+    }
+  },
+  {
+    "id": "horizonfitness",
+    "name": "Horizon Fitness",
+    "url": "https://www.horizonfitness.com",
+    "country": "US",
+    "currency": "USD",
+    "market": "US",
+    "kind": "sport",
+    "affiliate": {
+      "tag": "",
+      "template": ""
+    },
+    "program": {
+      "found": true,
+      "network": "UpPromote",
+      "commission": "8%",
+      "cookieDays": 30,
+      "sourceUrl": "https://uppromote.com/affiliate-directory/horizon-fitness/",
+      "confirmed": false,
+      "checkedAt": "2026-12-30",
+      "note": "Directorio UpPromote (nicho Fitness); no leido en la web oficial del programa."
+    }
+  },
+  {
+    "id": "oneractive",
+    "name": "Oner Active",
+    "url": "https://oneractive.com",
+    "country": "US",
+    "currency": "USD",
+    "market": "US",
+    "kind": "sport",
+    "affiliate": {
+      "tag": "",
+      "template": ""
+    },
+    "program": {
+      "found": true,
+      "network": "UpPromote",
+      "commission": "5% - 10%",
+      "cookieDays": 30,
+      "sourceUrl": "https://uppromote.com/affiliate-directory/oner-active/",
+      "confirmed": false,
+      "checkedAt": "2026-12-30",
+      "note": "Directorio UpPromote (nicho Apparel); no leido en la web oficial del programa."
+    }
+  },
+  {
+    "id": "princesspolly",
+    "name": "Princess Polly",
+    "url": "https://us.princesspolly.com",
+    "country": "US",
+    "currency": "USD",
+    "market": "US",
+    "kind": "fashion",
+    "affiliate": {
+      "tag": "",
+      "template": ""
+    },
+    "program": {
+      "found": true,
+      "network": "UpPromote",
+      "commission": "7% - 10%",
+      "cookieDays": 30,
+      "sourceUrl": "https://uppromote.com/affiliate-directory/princess-polly/",
+      "confirmed": false,
+      "checkedAt": "2026-12-30",
+      "note": "Directorio UpPromote (nicho Fashion); no leido en la web oficial del programa."
+    }
+  },
+  {
+    "id": "titanfitness",
+    "name": "Titan Fitness",
+    "url": "https://www.titan.fitness",
+    "country": "US",
+    "currency": "USD",
+    "market": "US",
+    "kind": "sport",
+    "affiliate": {
+      "tag": "",
+      "template": ""
+    },
+    "program": {
+      "found": true,
+      "network": "UpPromote",
+      "commission": "5%",
+      "cookieDays": 30,
+      "sourceUrl": "https://uppromote.com/affiliate-directory/titan-fitness/",
+      "confirmed": false,
+      "checkedAt": "2026-12-30",
+      "note": "Directorio UpPromote (nicho Fitness); no leido en la web oficial del programa."
+    }
+  },
+  {
+    "id": "xeroshoes",
+    "name": "Xero Shoes",
+    "url": "https://xeroshoes.com",
+    "country": "US",
+    "currency": "USD",
+    "market": "US",
+    "kind": "sport",
+    "affiliate": {
+      "tag": "",
+      "template": ""
+    },
+    "program": {
+      "found": true,
+      "network": "UpPromote",
+      "commission": "10%",
+      "cookieDays": 30,
+      "sourceUrl": "https://uppromote.com/affiliate-directory/xero-shoes/",
+      "confirmed": false,
+      "checkedAt": "2026-12-30",
+      "note": "Directorio UpPromote (nicho Shoes); no leido en la web oficial del programa."
+    }
+  },
+  {
+    "id": "firstphorm",
+    "name": "1st Phorm",
+    "url": "https://1stphorm.com",
+    "country": "US",
+    "currency": "USD",
+    "market": "US",
+    "kind": "sport",
+    "affiliate": {
+      "tag": "",
+      "template": ""
+    },
+    "program": {
+      "found": true,
+      "network": "UpPromote",
+      "commission": "25%",
+      "cookieDays": null,
+      "sourceUrl": "https://uppromote.com/affiliate-directory/1st-phorm/",
+      "confirmed": false,
+      "checkedAt": "2026-12-30",
+      "note": "Directorio UpPromote (nicho Fitness); no leido en la web oficial del programa."
     }
   }
 ]
