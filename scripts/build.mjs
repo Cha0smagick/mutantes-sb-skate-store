@@ -115,6 +115,7 @@ function shell({ lang, path: p, title, desc, image, jsonLd, body, ogType = "webs
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="fo-verify" content="0b10bdc3-eefe-4081-83fa-83e0e5f47828">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${esc(canonical)}">
