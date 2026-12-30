@@ -13,6 +13,9 @@ const ISSUES = "https://github.com/Cha0smagick/mutantes-sb-skate-store/issues";
 
 const retailers = JSON.parse(fs.readFileSync(path.join(dataDir, "retailers.json"), "utf8"));
 const products = JSON.parse(fs.readFileSync(path.join(dataDir, "products.json"), "utf8"));
+const fx = JSON.parse(fs.readFileSync(path.join(dataDir, "fx.json"), "utf8"));
+const fxDate = fmtDate(fx.date, "es");
+const hasMixed = products.some(p => p.offers.some(o => o.currency !== p.offers[0].currency));
 const retailerById = new Map(retailers.map(r => [r.id, r]));
 
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -26,8 +29,8 @@ const T = {
   es: {
     htmlLang: "es", switchLabel: "English", switchCode: "en",
     home: "Inicio", how: "Cómo funciona", affiliates: "Afiliados", privacy: "Privacidad",
-    kicker: "Comparador de precios de skate",
-    heroTitle: "El skate más barato. Verificado.",
+    kicker: "Comparador de precios de deporte y skate",
+    heroTitle: "Tu equipo, al precio más bajo. Verificado.",
     heroLead: (n, m, d) => `Comparamos ${n} productos en ${m} tiendas y te decimos en cuál están más baratos. Precios verificados el ${d}.`,
     searchPlaceholder: "Busca marca, modelo o producto…",
     searchLabel: "Buscar productos",
@@ -46,7 +49,8 @@ const T = {
     disclosureShort: "Divulgación: enlaces de afiliado. Si compras a través de ellos, ganamos una comisión sin coste extra para ti.",
     fullDisclosure: "Más información",
     priceNote: "Precio del artículo en la tienda, sin envío ni impuestos. Puede haber cambiado desde la verificación.",
-    footerAbout: "Mutantes SB store no vende ni despacha: compara precios y enlaza a tiendas oficiales.",
+    fxNote: d => `Las ofertas en otra moneda se convierten a USD con la tasa del ${d} (open.er-api.com). Sin envío ni impuestos.`,
+    footerAbout: "Mutantes SB store no vende ni despacha: compara precios de skate y deporte y enlaza a tiendas oficiales.",
     noProducts: "Todavía no hay productos comparados.",
     backHome: "Volver al comparador",
     otherOffers: "También lo venden estas tiendas",
@@ -56,8 +60,8 @@ const T = {
   en: {
     htmlLang: "en", switchLabel: "Español", switchCode: "es",
     home: "Home", how: "How it works", affiliates: "Affiliates", privacy: "Privacy",
-    kicker: "Skateboard price comparison",
-    heroTitle: "The cheapest skate gear. Verified.",
+    kicker: "Sports & skate price comparison",
+    heroTitle: "Your gear, at the lowest price. Verified.",
     heroLead: (n, m, d) => `We compare ${n} products across ${m} shops and tell you where they cost less. Prices checked on ${d}.`,
     searchPlaceholder: "Search brand, model or product…",
     searchLabel: "Search products",
@@ -76,7 +80,8 @@ const T = {
     disclosureShort: "Disclosure: affiliate links. If you buy through them, we earn a commission at no extra cost to you.",
     fullDisclosure: "Read more",
     priceNote: "Item price at the shop, excluding shipping and taxes. It may have changed since it was checked.",
-    footerAbout: "Mutantes SB store does not sell or ship anything: it compares prices and links to official shops.",
+    fxNote: d => `Offers in another currency are converted to USD at the ${d} rate (open.er-api.com). Excluding shipping and taxes.`,
+    footerAbout: "Mutantes SB store does not sell or ship anything: it compares skate and sports prices and links to official shops.",
     noProducts: "No products compared yet.",
     backHome: "Back to the comparison",
     otherOffers: "Also sold by these shops",
@@ -165,6 +170,7 @@ function cardHtml(lang, p) {
   const L = T[lang];
   const rel = relOf(route.product(lang, p.slug)) || "";
   const s = saving(p.offers);
+  const o0 = p.offers[0];
   const q = `${p.name} ${p.brand} ${catLabel(p.category, lang)} ${p.offers.map(o => shopName(o.retailer)).join(" ")}`.toLowerCase();
   const img = p.image
     ? `<img src="${esc(p.image)}" alt="${esc(p.name)}" loading="lazy" decoding="async">`
@@ -174,9 +180,9 @@ function cardHtml(lang, p) {
   <div class="card-body">
     <span class="brand">${esc(p.brand)}</span>
     <h3>${esc(p.name)}</h3>
-    <div class="price-row"><span class="from">${esc(L.from)}</span> <strong>${esc(money(p.offers[0].price, p.currency, lang))}</strong></div>
-    <div class="meta">${esc(shopName(p.offers[0].retailer))} · ${esc(L.shopsN(p.offers.length))}</div>
-    ${s ? `<span class="badge">${esc(L.save(money(s.amount, p.currency, lang), s.pct))}</span>` : ""}
+    <div class="price-row"><span class="from">${esc(L.from)}</span> <strong>${esc(money(o0.price, o0.currency, lang))}</strong>${o0.currency !== "USD" ? ` <span class="conv">≈ ${esc(money(o0.usd, "USD", lang))}</span>` : ""}</div>
+    <div class="meta">${esc(shopName(o0.retailer))} · ${esc(L.shopsN(p.offers.length))}</div>
+    ${s ? `<span class="badge">${esc(L.save(money(s.amount, s.currency, lang), s.pct))}</span>` : ""}
   </div>
 </a>`;
 }
@@ -211,6 +217,7 @@ function homePage(lang) {
     </div>
   </section>
   <p class="count" id="count" data-template="${esc(L.summary)}">${esc(L.summary.replace("{n}", String(list.length)))}</p>
+  ${hasMixed ? `<p class="note">${esc(L.fxNote(fmtDate(fx.date, lang)))}</p>` : ""}
   ${gridHtml(lang, list)}
   ${products.length === 0 ? `<p class="empty">${esc(L.noProducts)}</p>` : ""}
 </main>`;
@@ -245,7 +252,7 @@ function productPage(lang, p) {
     const href = buildAffiliateUrl(r, o.url);
     return `<tr class="${i === 0 ? "best" : ""}">
       <td class="shop"><strong>${esc(r.name)}</strong>${i === 0 ? ` <span class="badge badge-sm">${esc(L.cheapest)}</span>` : ""}<span class="ship">${esc(r.country)}</span></td>
-      <td class="num"><strong>${esc(money(o.price, p.currency, lang))}</strong>${o.compareAt ? ` <s>${esc(money(o.compareAt, p.currency, lang))}</s>` : ""}</td>
+      <td class="num"><strong>${esc(money(o.price, o.currency, lang))}</strong>${o.compareAt ? ` <s>${esc(money(o.compareAt, o.currency, lang))}</s>` : ""}${o.currency !== "USD" ? `<span class="ship">≈ ${esc(money(o.usd, "USD", lang))}</span>` : ""}</td>
       <td class="go"><a class="btn${i === 0 ? " btn-best" : ""}" href="${esc(href)}" target="_blank" rel="sponsored nofollow noopener">${esc(L.viewAt(r.name))} →</a></td>
     </tr>`;
   }).join("\n");
@@ -259,8 +266,8 @@ function productPage(lang, p) {
     <div class="product-info">
       <p class="kicker">${esc(p.brand)} · ${esc(cat)}</p>
       <h1>${esc(p.name)}</h1>
-      <p class="lead-price"><span class="from">${esc(L.from)}</span> <strong>${esc(money(p.offers[0].price, p.currency, lang))}</strong> <span class="at">${esc(shopName(p.offers[0].retailer))}</span></p>
-      ${s ? `<p><span class="badge">${esc(L.save(money(s.amount, p.currency, lang), s.pct))}</span></p>` : ""}
+      <p class="lead-price"><span class="from">${esc(L.from)}</span> <strong>${esc(money(p.offers[0].price, p.offers[0].currency, lang))}</strong> <span class="at">${esc(shopName(p.offers[0].retailer))}</span></p>
+      ${s ? `<p><span class="badge">${esc(L.save(money(s.amount, s.currency, lang), s.pct))}</span></p>` : ""}
       <h2 class="h2">${esc(L.priceTable)}</h2>
       <div class="table-wrap">
       <table class="offers">
@@ -271,6 +278,7 @@ ${rows}
       </table>
       </div>
       <p class="note">${esc(L.priceNote)} <strong>${esc(fmtDate(date, lang))}</strong>.</p>
+      ${p.offers.some(o => o.currency !== p.offers[0].currency) ? `<p class="note">${esc(L.fxNote(fmtDate(fx.date, lang)))}</p>` : ""}
       <p class="disclosure">${esc(L.disclosureShort)} <a href="${rel}${route.affiliates(lang)}">${esc(L.fullDisclosure)}</a></p>
     </div>
   </article>
@@ -279,12 +287,12 @@ ${rows}
     "@context": "https://schema.org", "@type": "Product", name: p.name, brand: { "@type": "Brand", name: p.brand || undefined },
     image: p.image ? [p.image] : undefined, category: cat,
     offers: p.offers.map(o => ({
-      "@type": "Offer", url: o.url, price: String(o.price), priceCurrency: p.currency,
+      "@type": "Offer", url: o.url, price: String(o.price), priceCurrency: o.currency,
       availability: "https://schema.org/InStock", seller: { "@type": "Organization", name: shopName(o.retailer) },
     })),
   };
-  const desc = `${p.name}: ${L.from} ${money(p.offers[0].price, p.currency, lang)} ${L.viewAt(shopName(p.offers[0].retailer))}. ${p.offers.length} ${lang === "es" ? "tiendas comparadas" : "shops compared"}.`;
-  return shell({ lang, path: routeP, title: `${p.name} — ${L.from} ${money(p.offers[0].price, p.currency, lang)} | Mutantes SB store`, desc, image: p.image || "", jsonLd, body, ogType: "product" });
+  const desc = `${p.name}: ${L.from} ${money(p.offers[0].price, p.offers[0].currency, lang)} ${L.viewAt(shopName(p.offers[0].retailer))}. ${p.offers.length} ${lang === "es" ? "tiendas comparadas" : "shops compared"}.`;
+  return shell({ lang, path: routeP, title: `${p.name} — ${L.from} ${money(p.offers[0].price, p.offers[0].currency, lang)} | Mutantes SB store`, desc, image: p.image || "", jsonLd, body, ogType: "product" });
 }
 
 function legalPage(lang, kind) {
@@ -306,11 +314,13 @@ const legalCopy = {
       title: "Cómo funciona",
       desc: "Cómo Mutantes SB store compara precios de skate y cómo gana dinero.",
       html: `
-<p><strong>Mutantes SB store es un comparador de precios de skateboarding.</strong> No vendemos, no tenemos stock y no despachamos pedidos: reunimos el precio de un mismo artículo en varias tiendas, te decimos dónde está más barato y te llevamos a la tienda oficial para que compres allí.</p>
+<p><strong>Mutantes SB store es un comparador de precios de skateboarding y deporte.</strong> No vendemos, no tenemos stock y no despachamos pedidos: reunimos el precio de un mismo artículo en varias tiendas, te decimos dónde está más barato y te llevamos a la tienda oficial para que compres allí.</p>
 <h2>Qué es "lo más barato"</h2>
 <ul>
 <li>Comparamos el <strong>mismo artículo</strong>: misma marca, modelo, medida y color, dentro del mismo mercado y la misma moneda. No comparamos un producto con otro parecido.</li>
 <li>El precio es el del artículo en la tienda, <strong>sin envío, sin impuestos ni aduanas</strong>. El precio final lo marca la tienda al pagar.</li>
+<li>Si un producto aparece en tiendas con monedas distintas, las ofertas se convierten a USD con el tipo de cambio del día (open.er-api.com) solo para ordenar y comparar; el precio válido es siempre el de la tienda en su moneda.</li>
+<li>Solo mostramos tiendas con programa de afiliado o de creadores, y ofertas con stock disponible en el momento de la verificación.</li>
 <li>Solo mostramos ofertas con stock disponible en el momento de la verificación. Si una tienda se queda sin stock o cambia el precio, el dato puede quedar desactualizado hasta la siguiente comprobación: cada precio lleva su fecha.</li>
 <li>Las tablas se ordenan por precio, de menor a mayor. La comisión nunca cambia el orden.</li>
 </ul>
@@ -353,11 +363,13 @@ const legalCopy = {
       title: "How it works",
       desc: "How Mutantes SB store compares skateboard prices and makes money.",
       html: `
-<p><strong>Mutantes SB store is a skateboard price comparison site.</strong> We do not sell, hold stock or ship orders: we collect the price of the same item across several shops, tell you where it is cheaper and send you to the official shop to buy it there.</p>
+<p><strong>Mutantes SB store is a skateboarding and sports price comparison site.</strong> We do not sell, hold stock or ship orders: we collect the price of the same item across several shops, tell you where it is cheaper and send you to the official shop to buy it there.</p>
 <h2>What "cheapest" means</h2>
 <ul>
 <li>We compare the <strong>same item</strong>: same brand, model, size and colour, within the same market and currency. We never compare one product to a similar one.</li>
 <li>The price is the item price at the shop, <strong>excluding shipping, taxes and customs</strong>. The shop sets the final price at checkout.</li>
+<li>When a product is sold in different currencies, offers are converted to USD at the day's rate (open.er-api.com) only to sort and compare; the valid price is always the shop's own price in its currency.</li>
+<li>We only list shops with an affiliate or creator programme, and offers in stock at check time.</li>
 <li>Only offers in stock at check time are shown. If a shop sells out or changes its price, the figure can be stale until the next check: every price shows its date.</li>
 <li>Tables sort by price, lowest first. Commission never changes the order.</li>
 </ul>

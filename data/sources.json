@@ -1,38 +1,12 @@
 [
-  {
-    "id": "onboardsk8",
-    "platform": "shopify",
-    "baseUrl": "https://onboardsk8.com",
-    "enabled": true,
-    "legalBasis": "robots.txt del storefront permite /products; catalogo publico products.json de Shopify"
-  },
-  {
-    "id": "monkeys",
-    "platform": "shopify",
-    "baseUrl": "https://monkeysskateboarding.com",
-    "enabled": true,
-    "legalBasis": "robots.txt del storefront permite /products; catalogo publico products.json de Shopify"
-  },
-  {
-    "id": "slamcity",
-    "platform": "shopify",
-    "baseUrl": "https://www.slamcity.com",
-    "enabled": true,
-    "legalBasis": "robots.txt del storefront permite /products; catalogo publico products.json de Shopify"
-  },
-  {
-    "id": "routeone",
-    "platform": "shopify",
-    "baseUrl": "https://www.routeone.co.uk",
-    "enabled": true,
-    "legalBasis": "robots.txt del storefront permite /products; catalogo publico products.json de Shopify"
-  },
-  {
-    "id": "ccs",
-    "platform": "shopify",
-    "baseUrl": "https://shop.ccs.com",
-    "enabled": false,
-    "legalBasis": "robots.txt del storefront permite /products; catalogo publico products.json de Shopify",
-    "note": "Desactivado: unica tienda USD sin pareja de comparacion. Activar cuando haya una segunda tienda US."
-  }
+  { "id": "ccs", "platform": "shopify", "baseUrl": "https://shop.ccs.com", "currency": "USD", "enabled": true, "legalBasis": "robots.txt del storefront permite /products; catalogo publico products.json de Shopify" },
+  { "id": "routeone", "platform": "shopify", "baseUrl": "https://www.routeone.co.uk", "currency": "GBP", "enabled": true, "legalBasis": "robots.txt del storefront permite /products; catalogo publico products.json de Shopify" },
+  { "id": "skatetilldeath", "platform": "shopify", "baseUrl": "https://www.skatetilldeath.com", "currency": "EUR", "enabled": true, "legalBasis": "robots.txt del storefront permite /products; catalogo publico products.json de Shopify" },
+  { "id": "etnies", "platform": "shopify", "baseUrl": "https://www.etnies.com", "currency": "USD", "enabled": true, "legalBasis": "robots.txt del storefront permite /products; catalogo publico products.json de Shopify" },
+  { "id": "emerica", "platform": "shopify", "baseUrl": "https://www.emerica.com", "currency": "USD", "enabled": true, "legalBasis": "robots.txt del storefront permite /products; catalogo publico products.json de Shopify" },
+  { "id": "reebok", "platform": "shopify", "baseUrl": "https://www.reebok.com", "currency": "USD", "enabled": true, "legalBasis": "robots.txt del storefront permite /products; catalogo publico products.json de Shopify" },
+  { "id": "decathlon", "platform": "shopify", "baseUrl": "https://www.decathlon.com", "currency": "USD", "enabled": true, "legalBasis": "robots.txt del storefront permite /products; catalogo publico products.json de Shopify" },
+  { "id": "primitive", "platform": "shopify", "baseUrl": "https://www.primitiveskate.com", "currency": "USD", "enabled": true, "legalBasis": "robots.txt del storefront permite /products; catalogo publico products.json de Shopify" },
+  { "id": "phyzics", "platform": "shopify", "baseUrl": "https://phyzicsskateboards.com", "currency": "USD", "enabled": true, "legalBasis": "robots.txt del storefront permite /products; catalogo publico products.json de Shopify" },
+  { "id": "pizza", "platform": "shopify", "baseUrl": "https://pizzaskateboards.com", "currency": "USD", "enabled": true, "legalBasis": "robots.txt del storefront permite /products; catalogo publico products.json de Shopify" }
 ]

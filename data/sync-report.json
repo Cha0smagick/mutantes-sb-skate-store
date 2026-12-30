@@ -1,20 +1,10 @@
 {
-  "ranAt": "2026-12-30T19:23:18.144Z",
+  "ranAt": "2026-12-30T19:55:59.815Z",
   "sources": [
     {
-      "id": "onboardsk8",
-      "fetched": 819,
-      "normalized": 785
-    },
-    {
-      "id": "monkeys",
-      "fetched": 401,
-      "normalized": 393
-    },
-    {
-      "id": "slamcity",
-      "fetched": 5918,
-      "normalized": 3463
+      "id": "ccs",
+      "fetched": 15000,
+      "normalized": 14990
     },
     {
       "id": "routeone",
@@ -22,12 +12,51 @@
       "normalized": 6008
     },
     {
-      "id": "ccs",
-      "skipped": "desactivado",
-      "count": 0
+      "id": "skatetilldeath",
+      "fetched": 555,
+      "normalized": 537
+    },
+    {
+      "id": "etnies",
+      "fetched": 189,
+      "normalized": 181
+    },
+    {
+      "id": "emerica",
+      "fetched": 61,
+      "normalized": 61
+    },
+    {
+      "id": "reebok",
+      "fetched": 1524,
+      "normalized": 1398
+    },
+    {
+      "id": "decathlon",
+      "fetched": 573,
+      "normalized": 320
+    },
+    {
+      "id": "primitive",
+      "fetched": 1665,
+      "normalized": 604
+    },
+    {
+      "id": "phyzics",
+      "fetched": 49,
+      "normalized": 49
+    },
+    {
+      "id": "pizza",
+      "fetched": 30,
+      "normalized": 15
     }
   ],
-  "products": 167,
-  "offers": 334,
+  "products": 324,
+  "offers": 648,
+  "fx": {
+    "ok": true,
+    "date": "2026-12-30"
+  },
   "ok": true
 }

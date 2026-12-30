@@ -41,6 +41,8 @@ try {
 const retailers = read("retailers.json");
 const sources = read("sources.json");
 const products = read("products.json");
+const fx = read("fx.json");
+ok(fx && fx.base === "USD" && fx.rates && Object.keys(fx.rates).length > 0, "fx.json invalido");
 
 ok(Array.isArray(retailers) && retailers.length > 0, "retailers.json vacio");
 const rIds = new Set();
@@ -75,15 +77,19 @@ for (const p of products) {
     seen.add(o.retailer);
     ok(/^https:\/\//.test(o.url || ""), `producto ${p.slug}: url de oferta invalida`);
     ok(Number.isFinite(o.price) && o.price > 0, `producto ${p.slug}: precio invalido en ${o.retailer}`);
-    ok(dateRe.test(o.checkedAt || ""), `producto ${p.slug}: checkedAt invalida`);
     const r = retailers.find(x => x.id === o.retailer);
-    if (r) ok(r.currency === p.currency, `producto ${p.slug}: moneda ${p.currency} no coincide con ${r.id} (${r.currency})`);
+    ok(dateRe.test(o.checkedAt || ""), `producto ${p.slug}: checkedAt invalida`);
+    ok(!!r && o.currency === r.currency, `producto ${p.slug}: moneda de oferta no coincide con la tienda ${o.retailer}`);
+    const rate = fx.rates && fx.rates[o.currency];
+    ok(Number.isFinite(rate) && rate > 0, `fx.json sin tasa para ${o.currency}`);
+    if (Number.isFinite(rate) && rate > 0) ok(Math.abs((o.usd ?? 0) - Math.round((o.price / rate) * 100) / 100) <= 0.011, `producto ${p.slug}: usd mal calculado en ${o.retailer}`);
     try { buildAffiliateUrl(r, o.url); } catch (e) { fail(`producto ${p.slug}: enlace de afiliado roto en ${o.retailer}: ${e.message}`); }
     offersTotal++;
   }
   if (p.offers.length >= 2) multi++;
-  const sorted = p.offers.every((o, i) => i === 0 || p.offers[i - 1].price <= o.price);
-  ok(sorted, `producto ${p.slug}: ofertas no ordenadas por precio`);
+  ok(p.currency === p.offers[0].currency, `producto ${p.slug}: currency no es la de la oferta mas barata`);
+  const sorted = p.offers.every((o, i) => i === 0 || (p.offers[i - 1].usd ?? p.offers[i - 1].price) <= (o.usd ?? o.price));
+  ok(sorted, `producto ${p.slug}: ofertas no ordenadas por precio convertido`);
 }
 
 const summary = { productos: products.length, ofertas: offersTotal, conComparativa: multi, tiendas: [...new Set(products.flatMap(p => p.offers.map(o => o.retailer)))].length };

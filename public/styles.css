@@ -73,6 +73,7 @@ h1 { font-size: clamp(2.2rem, 6vw, 4.1rem); line-height: .98; letter-spacing: -.
 .price-row .from { font-size: .78rem; color: var(--muted); }
 .price-row strong { font-size: 1.25rem; letter-spacing: -.01em; font-variant-numeric: tabular-nums; }
 .meta { font-size: .78rem; color: var(--muted); }
+.conv { font-size: .72rem; color: var(--muted); white-space: nowrap; }
 .badge {
   display: inline-block; align-self: flex-start; background: var(--accent); color: #fff; font-size: .7rem;
   font-weight: 800; letter-spacing: .04em; text-transform: uppercase; padding: 3px 8px; border-radius: var(--radius);

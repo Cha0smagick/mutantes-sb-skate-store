@@ -1,4 +1,4 @@
-// scripts/lib.mjs — utilidades compartidas: normalizacion, emparejamiento entre tiendas, enlaces de afiliado.
+// scripts/lib.mjs — utilidades compartidas: normalizacion, emparejamiento entre tiendas, enlaces de afiliado, monedas.
 
 export const today = () => new Date().toISOString().slice(0, 10);
 export const round2 = n => Math.round(n * 100) / 100;
@@ -8,15 +8,17 @@ export const norm = s => String(s ?? "").toLowerCase().normalize("NFD").replace(
 const STOP = new Set(`skateboard skateboards skate skateboarding the and with of for a an in on x de la el los las con para por
 shoe shoes footwear zapatos zapato zapatillas deck decks tabla tablas complete completes completa completas pre built prebuilt
 wheels wheel ruedas rueda trucks truck eje ejes bearings rodamientos bearing t shirt tshirt shirt camiseta tee hoodie buso hoody
-sweatshirt cap gorra hat beanie gorro socks medias pant pantalon pants trousers jacket chaqueta belt cinturon backpack maleta bag`.split(/\s+/));
+sweatshirt cap gorra hat beanie gorro socks medias pant pantalon pants trousers jacket chaqueta belt cinturon backpack maleta bag
+short shorts legging leggings jogger joggers`.split(/\s+/));
 
 const COLORS = new Set(`black white red blue green grey gray natural yellow orange pink purple brown tan beige cream navy maroon burgundy khaki olive gold silver clear multi camo wood neon teal mint lilac charcoal slate stone wheat gum`.split(/\s+/));
 
-// El orden importa: "completes" antes que "decks" ("Tabla Completa" es completa) y "shoes" (zapatos/zapatillas) antes que el resto.
-const CAT_ORDER = ["shoes", "completes", "decks", "wheels", "trucks", "bearings", "grip", "tshirts", "hoodies", "jackets", "pants", "headwear", "socks"];
+// El orden importa: "completes" antes que "decks" ("Tabla Completa" es completa); tshirts antes que "shorts"
+// ("Short Sleeve T-Shirt"); "shoes" (zapatos/zapatillas) antes que el resto.
+const CAT_ORDER = ["shoes", "completes", "decks", "wheels", "trucks", "bearings", "grip", "tshirts", "hoodies", "jackets", "pants", "shorts", "headwear", "socks"];
 
 export const CATEGORIES = {
-  shoes: { es: "Zapatillas", en: "Shoes", re: /shoe|zapato|zapatilla|footwear/i },
+  shoes: { es: "Zapatillas", en: "Shoes", re: /shoe|zapato|zapatilla|footwear|sneaker/i },
   completes: { es: "Completas", en: "Completes", re: /complet/i },
   decks: { es: "Tablas", en: "Decks", re: /deck|tabla(?!.*coleccion)/i },
   wheels: { es: "Ruedas", en: "Wheels", re: /wheel|rueda/i },
@@ -24,17 +26,25 @@ export const CATEGORIES = {
   bearings: { es: "Rodamientos", en: "Bearings", re: /bear|rodam/i },
   grip: { es: "Lijas", en: "Grip", re: /grip|lija/i },
   tshirts: { es: "Camisetas", en: "T-Shirts", re: /shirt|camiseta|\btee\b/i },
-  hoodies: { es: "Sudaderas", en: "Hoodies", re: /hoodie|buso|hood\b/i },
-  jackets: { es: "Chaquetas", en: "Jackets", re: /jacket|chaqueta/i },
-  pants: { es: "Pantalones", en: "Pants", re: /pant|trouser/i },
+  hoodies: { es: "Sudaderas", en: "Hoodies", re: /hoodie|buso|hood\b|sweatshirt|fleece/i },
+  jackets: { es: "Chaquetas", en: "Jackets", re: /jacket|chaqueta|puffer|outerwear/i },
+  pants: { es: "Pantalones", en: "Pants", re: /pant|trouser|legging|jogger/i },
+  shorts: { es: "Pantalones cortos", en: "Shorts", re: /shorts?\b/i },
   headwear: { es: "Gorras y gorros", en: "Hats & Beanies", re: /cap|gorra|beanie|gorro|\bhat\b/i },
   socks: { es: "Medias", en: "Socks", re: /sock|media/i },
 };
 
-export function categoryOf(type) {
-  const t = String(type ?? "");
+export function categoryOf(...parts) {
+  const t = parts.flat(Infinity).filter(x => typeof x === "string").join(" ");
+  if (!t) return null;
   for (const c of CAT_ORDER) if (CATEGORIES[c].re.test(t)) return c;
   return null;
+}
+
+function recCategory(rec) {
+  if (rec.category) return rec.category;
+  const tags = Array.isArray(rec.tags) ? rec.tags.join(" ") : "";
+  return categoryOf(rec.type, tags) || categoryOf(rec.title);
 }
 
 export function tokensOf(title) {
@@ -55,7 +65,7 @@ const numsKey = nums => nums.map(numKey).sort().join(",");
 
 function prepared(rec) {
   const { toks, nums, colors } = tokensOf(rec.title);
-  return { cat: rec.category || categoryOf(rec.type), vendorKey: norm(rec.vendor).split(" ")[0] || "", toks, nums, colors };
+  return { cat: recCategory(rec), vendorKey: norm(rec.vendor).split(" ")[0] || "", toks, nums, colors };
 }
 
 function score(a, b) {
@@ -127,6 +137,7 @@ export function normalizeShopifyProduct(p, baseUrl) {
     handle,
     vendor: String(p.vendor || "").trim(),
     type: String(p.type ?? p.product_type ?? ""),
+    tags: Array.isArray(p.tags) ? p.tags.map(String) : [],
     price: best.price,
     compareAt: best.compareAt && best.compareAt > best.price ? best.compareAt : null,
     available: true,
@@ -135,8 +146,10 @@ export function normalizeShopifyProduct(p, baseUrl) {
   };
 }
 
-// Empareja catalogos de tiendas de la misma moneda y devuelve los productos con >= 2 ofertas.
-export function buildProducts(retailers, catalogs, { threshold = 0.8, checkedAt = today() } = {}) {
+// Empareja catalogos (tambien entre monedas distintas) y devuelve los productos con >= 2 ofertas.
+// fx = { rates: { USD: 1, EUR: 0.85, ... } } (unidades de cada moneda por 1 USD). Cada oferta lleva `usd`.
+export function buildProducts(retailers, catalogs, { threshold = 0.8, checkedAt = today(), fx } = {}) {
+  const rates = fx && fx.rates ? fx.rates : null;
   const byId = new Map(retailers.map(r => [r.id, r]));
   const order = new Map(retailers.map((r, i) => [r.id, i]));
   const ids = Object.keys(catalogs).filter(id => catalogs[id] && catalogs[id].length && byId.has(id));
@@ -154,12 +167,18 @@ export function buildProducts(retailers, catalogs, { threshold = 0.8, checkedAt 
 
   for (let i = 0; i < ids.length; i++) {
     for (let j = i + 1; j < ids.length; j++) {
-      if (byId.get(ids[i]).currency !== byId.get(ids[j]).currency) continue;
       for (const p of matchCatalogs(catalogs[ids[i]], catalogs[ids[j]], threshold)) {
         union(`${ids[i]}::${p.a.id}`, `${ids[j]}::${p.b.id}`);
       }
     }
   }
+
+  const toUsd = (price, currency) => {
+    if (!rates || !Number.isFinite(rates[currency]) || rates[currency] <= 0) {
+      throw new Error(`sin tipo de cambio para ${currency} (data/fx.json)`);
+    }
+    return price / rates[currency];
+  };
 
   const clusters = new Map();
   for (const key of parent.keys()) {
@@ -184,18 +203,23 @@ export function buildProducts(retailers, catalogs, { threshold = 0.8, checkedAt 
     if (perRetailer.size < 2) continue;
     const entries = [...perRetailer.entries()].sort((x, y) => order.get(x[0]) - order.get(y[0]));
     const primary = entries[0][1];
-    const category = categoryOf(primary.type);
+    const category = recCategory(primary);
     if (!category) continue;
-    const offers = entries.map(([rid, rec]) => ({
-      retailer: rid,
-      title: rec.title,
-      url: rec.url,
-      price: round2(rec.price),
-      compareAt: rec.compareAt ? round2(rec.compareAt) : null,
-      image: rec.image || null,
-      vendor: rec.vendor || "",
-      checkedAt,
-    })).sort((x, y) => x.price - y.price || x.retailer.localeCompare(y.retailer));
+    const offers = entries.map(([rid, rec]) => {
+      const r = byId.get(rid);
+      return {
+        retailer: rid,
+        title: rec.title,
+        url: rec.url,
+        price: round2(rec.price),
+        compareAt: rec.compareAt ? round2(rec.compareAt) : null,
+        currency: r.currency,
+        usd: round2(toUsd(rec.price, r.currency)),
+        image: rec.image || null,
+        vendor: rec.vendor || "",
+        checkedAt,
+      };
+    }).sort((x, y) => x.usd - y.usd || x.retailer.localeCompare(y.retailer));
     const slug = uniqueSlug(slugFor(primary.title, category), usedSlugs);
     products.push({
       slug,
@@ -203,7 +227,7 @@ export function buildProducts(retailers, catalogs, { threshold = 0.8, checkedAt 
       brand: primary.vendor || "",
       category,
       image: offers.find(o => o.image)?.image || null,
-      currency: byId.get(entries[0][0]).currency,
+      currency: offers[0].currency,
       market: byId.get(entries[0][0]).market,
       offers,
     });
@@ -228,11 +252,14 @@ export function money(amount, currency, lang = "es") {
   return new Intl.NumberFormat(locale, { style: "currency", currency, currencyDisplay: "narrowSymbol", minimumFractionDigits: digits, maximumFractionDigits: digits }).format(amount);
 }
 
+// Ahorro con ofertas ordenadas por precio (usd si mezcla monedas). Devuelve null si < 1%.
 export function saving(offers) {
   if (!offers || offers.length < 2) return null;
-  const min = offers[0].price, max = offers[offers.length - 1].price;
-  if (max <= min) return null;
+  const same = offers.every(o => (o.currency || "") === (offers[0].currency || ""));
+  const val = o => (same ? o.price : (o.usd ?? o.price));
+  const min = val(offers[0]), max = val(offers[offers.length - 1]);
+  if (!(max > min)) return null;
   const pct = Math.round(((max - min) / max) * 100);
-  if (pct < 1) return null; // diferencias de céntimos no son un ahorro que anunciar
-  return { amount: round2(max - min), pct };
+  if (pct < 1) return null;
+  return { amount: round2(max - min), pct, currency: same ? offers[0].currency : "USD" };
 }

@@ -1,68 +1,12 @@
 [
   {
-    "id": "onboardsk8",
-    "name": "On Board Shop",
-    "url": "https://onboardsk8.com",
-    "country": "CO",
-    "currency": "COP",
-    "market": "CO",
-    "affiliate": { "tag": "", "template": "" },
-    "program": {
-      "found": false,
-      "note": "Sin programa de afiliados publico conocido (revisado 30-dic-2026)."
-    }
-  },
-  {
-    "id": "monkeys",
-    "name": "Monkeys Skateboarding",
-    "url": "https://monkeysskateboarding.com",
-    "country": "CO",
-    "currency": "COP",
-    "market": "CO",
-    "affiliate": { "tag": "", "template": "" },
-    "program": {
-      "found": false,
-      "note": "Sin programa de afiliados publico conocido (revisado 30-dic-2026)."
-    }
-  },
-  {
-    "id": "slamcity",
-    "name": "Slam City Skates",
-    "url": "https://www.slamcity.com",
-    "country": "GB",
-    "currency": "GBP",
-    "market": "UK",
-    "affiliate": { "tag": "", "template": "" },
-    "program": {
-      "found": false,
-      "note": "Sin programa de afiliados publico conocido (revisado 30-dic-2026)."
-    }
-  },
-  {
-    "id": "routeone",
-    "name": "Route One",
-    "url": "https://www.routeone.co.uk",
-    "country": "GB",
-    "currency": "GBP",
-    "market": "UK",
-    "affiliate": { "tag": "", "template": "" },
-    "program": {
-      "found": true,
-      "network": "Sovrn Commerce",
-      "commission": "n/d (visible al unirse)",
-      "cookieDays": null,
-      "sourceUrl": "",
-      "confirmed": false,
-      "note": "Visto en resultado de buscador: 'Route One Affiliate Program | Sovrn Commerce'. Falta leer la ficha y solicitar plaza."
-    }
-  },
-  {
     "id": "ccs",
     "name": "CCS",
     "url": "https://shop.ccs.com",
     "country": "US",
     "currency": "USD",
     "market": "US",
+    "kind": "skate",
     "affiliate": { "tag": "", "template": "" },
     "program": {
       "found": true,
@@ -72,7 +16,187 @@
       "sourceUrl": "https://www.flexoffers.com/affiliate-programs/ccs-com-affiliate-program/",
       "confirmed": true,
       "checkedAt": "2026-12-30",
-      "note": "Ficha de FlexOffers leida el 30-dic-2026: 4.8% sobre ventas, cookie de 5 dias."
+      "note": "Ficha de FlexOffers leida: 4.8% sobre ventas, cookie de 5 dias."
+    }
+  },
+  {
+    "id": "routeone",
+    "name": "Route One",
+    "url": "https://www.routeone.co.uk",
+    "country": "GB",
+    "currency": "GBP",
+    "market": "UK",
+    "kind": "skate",
+    "affiliate": { "tag": "", "template": "" },
+    "program": {
+      "found": true,
+      "network": "Sovrn Commerce",
+      "commission": "n/d (visible al unirse)",
+      "cookieDays": null,
+      "sourceUrl": "",
+      "confirmed": false,
+      "checkedAt": "2026-12-30",
+      "note": "Listado en el directorio de Sovrn Commerce (visto en buscador); ficha no leida."
+    }
+  },
+  {
+    "id": "skatetilldeath",
+    "name": "SkateTillDeath",
+    "url": "https://www.skatetilldeath.com",
+    "country": "BE",
+    "currency": "EUR",
+    "market": "EU",
+    "kind": "skate",
+    "affiliate": { "tag": "", "template": "" },
+    "program": {
+      "found": true,
+      "network": "UpPromote (programa propio)",
+      "commission": "10%",
+      "cookieDays": null,
+      "sourceUrl": "https://www.skatetilldeath.com/en-de/pages/join-our-affiliate-program",
+      "confirmed": true,
+      "checkedAt": "2026-12-30",
+      "note": "Pagina oficial leida (envia desde Belgica, tienda oldschool desde 2014). UpPromote af.uppromote.com/skatetilldeath: 10% (visto en buscador)."
+    }
+  },
+  {
+    "id": "etnies",
+    "name": "etnies",
+    "url": "https://www.etnies.com",
+    "country": "US",
+    "currency": "USD",
+    "market": "US",
+    "kind": "skate",
+    "affiliate": { "tag": "", "template": "" },
+    "program": {
+      "found": true,
+      "network": "Shopify Collabs",
+      "commission": "n/d",
+      "cookieDays": null,
+      "sourceUrl": "https://www.etnies.com/pages/for-creators",
+      "confirmed": false,
+      "checkedAt": "2026-12-30",
+      "note": "Pagina de creadores de etnies (vista en buscador: comision via Shopify Collabs); tambien listado en Sovrn y FlexOffers."
+    }
+  },
+  {
+    "id": "emerica",
+    "name": "Emerica",
+    "url": "https://www.emerica.com",
+    "country": "US",
+    "currency": "USD",
+    "market": "US",
+    "kind": "skate",
+    "affiliate": { "tag": "", "template": "" },
+    "program": {
+      "found": true,
+      "network": "Agregador (shopper.com)",
+      "commission": "n/d",
+      "cookieDays": null,
+      "sourceUrl": "",
+      "confirmed": false,
+      "checkedAt": "2026-12-30",
+      "note": "Listado de programa de afiliados visto en buscador; ficha oficial no leida."
+    }
+  },
+  {
+    "id": "reebok",
+    "name": "Reebok",
+    "url": "https://www.reebok.com",
+    "country": "US",
+    "currency": "USD",
+    "market": "US",
+    "kind": "sport",
+    "affiliate": { "tag": "", "template": "" },
+    "program": {
+      "found": true,
+      "network": "Sovrn Commerce",
+      "commission": "n/d",
+      "cookieDays": null,
+      "sourceUrl": "",
+      "confirmed": false,
+      "checkedAt": "2026-12-30",
+      "note": "Listado en Sovrn Commerce (visto en buscador)."
+    }
+  },
+  {
+    "id": "decathlon",
+    "name": "Decathlon",
+    "url": "https://www.decathlon.com",
+    "country": "US",
+    "currency": "USD",
+    "market": "US",
+    "kind": "sport",
+    "affiliate": { "tag": "", "template": "" },
+    "program": {
+      "found": true,
+      "network": "Impact (CA) / Awin (UK)",
+      "commission": "n/d",
+      "cookieDays": null,
+      "sourceUrl": "",
+      "confirmed": false,
+      "checkedAt": "2026-12-30",
+      "note": "Paginas oficiales decathlon.ca/en/lp/affiliate (Impact) y decathlon.co.uk/lp (Awin) vistas en buscador; programa por pais."
+    }
+  },
+  {
+    "id": "primitive",
+    "name": "Primitive Skate",
+    "url": "https://www.primitiveskate.com",
+    "country": "US",
+    "currency": "USD",
+    "market": "US",
+    "kind": "skate",
+    "affiliate": { "tag": "", "template": "" },
+    "program": {
+      "found": true,
+      "network": "FlexOffers (aviso: no disponible en su sistema)",
+      "commission": "6%",
+      "cookieDays": 30,
+      "sourceUrl": "https://www.flexoffers.com/affiliate-programs/primitive-skate-affiliate-program/",
+      "confirmed": false,
+      "checkedAt": "2026-12-30",
+      "note": "Ficha FlexOffers (14-ago-2026): 6%, cookie 30 dias, pero con aviso 'not currently offering this affiliate program in our system'. Agregadores (getlasso, affi.io) lo listan. Confirmar antes de contar con el."
+    }
+  },
+  {
+    "id": "phyzics",
+    "name": "Phyzics Skateboards",
+    "url": "https://phyzicsskateboards.com",
+    "country": "US",
+    "currency": "USD",
+    "market": "US",
+    "kind": "skate",
+    "affiliate": { "tag": "", "template": "" },
+    "program": {
+      "found": true,
+      "network": "Propio",
+      "commission": "hasta 15%",
+      "cookieDays": 30,
+      "sourceUrl": "https://phyzicsskateboards.com/pages/affiliate-application",
+      "confirmed": true,
+      "checkedAt": "2026-12-30",
+      "note": "Pagina oficial leida: hasta 15% de comision, cookie de 30 dias."
+    }
+  },
+  {
+    "id": "pizza",
+    "name": "Pizza Skateboards",
+    "url": "https://pizzaskateboards.com",
+    "country": "N/D",
+    "currency": "USD",
+    "market": "US",
+    "kind": "skate",
+    "affiliate": { "tag": "", "template": "" },
+    "program": {
+      "found": true,
+      "network": "UpPromote",
+      "commission": "10%",
+      "cookieDays": null,
+      "sourceUrl": "https://af.uppromote.com/pizzaskateboards/register",
+      "confirmed": false,
+      "checkedAt": "2026-12-30",
+      "note": "Registro UpPromote visto en buscador: 10% por venta referida."
     }
   }
 ]
