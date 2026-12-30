@@ -1,0 +1,31 @@
+name: refresh
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node scripts/refresh.mjs
+      - run: node scripts/check.mjs
+      - name: Commit si cambian los productos
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/products.json data/sync-report.json
+          if git diff --cached --quiet -- data/products.json; then
+            echo "Sin cambios en productos"
+          else
+            git commit -m "data: refresco de precios $(date -u +%F)"
+            git push
+          fi

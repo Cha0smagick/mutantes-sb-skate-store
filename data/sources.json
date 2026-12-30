@@ -1,0 +1,38 @@
+[
+  {
+    "id": "onboardsk8",
+    "platform": "shopify",
+    "baseUrl": "https://onboardsk8.com",
+    "enabled": true,
+    "legalBasis": "robots.txt del storefront permite /products; catalogo publico products.json de Shopify"
+  },
+  {
+    "id": "monkeys",
+    "platform": "shopify",
+    "baseUrl": "https://monkeysskateboarding.com",
+    "enabled": true,
+    "legalBasis": "robots.txt del storefront permite /products; catalogo publico products.json de Shopify"
+  },
+  {
+    "id": "slamcity",
+    "platform": "shopify",
+    "baseUrl": "https://www.slamcity.com",
+    "enabled": true,
+    "legalBasis": "robots.txt del storefront permite /products; catalogo publico products.json de Shopify"
+  },
+  {
+    "id": "routeone",
+    "platform": "shopify",
+    "baseUrl": "https://www.routeone.co.uk",
+    "enabled": true,
+    "legalBasis": "robots.txt del storefront permite /products; catalogo publico products.json de Shopify"
+  },
+  {
+    "id": "ccs",
+    "platform": "shopify",
+    "baseUrl": "https://shop.ccs.com",
+    "enabled": false,
+    "legalBasis": "robots.txt del storefront permite /products; catalogo publico products.json de Shopify",
+    "note": "Desactivado: unica tienda USD sin pareja de comparacion. Activar cuando haya una segunda tienda US."
+  }
+]

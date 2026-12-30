@@ -1,0 +1,33 @@
+{
+  "ranAt": "2026-12-30T19:23:18.144Z",
+  "sources": [
+    {
+      "id": "onboardsk8",
+      "fetched": 819,
+      "normalized": 785
+    },
+    {
+      "id": "monkeys",
+      "fetched": 401,
+      "normalized": 393
+    },
+    {
+      "id": "slamcity",
+      "fetched": 5918,
+      "normalized": 3463
+    },
+    {
+      "id": "routeone",
+      "fetched": 12529,
+      "normalized": 6008
+    },
+    {
+      "id": "ccs",
+      "skipped": "desactivado",
+      "count": 0
+    }
+  ],
+  "products": 167,
+  "offers": 334,
+  "ok": true
+}

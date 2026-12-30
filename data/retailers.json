@@ -1,0 +1,78 @@
+[
+  {
+    "id": "onboardsk8",
+    "name": "On Board Shop",
+    "url": "https://onboardsk8.com",
+    "country": "CO",
+    "currency": "COP",
+    "market": "CO",
+    "affiliate": { "tag": "", "template": "" },
+    "program": {
+      "found": false,
+      "note": "Sin programa de afiliados publico conocido (revisado 30-dic-2026)."
+    }
+  },
+  {
+    "id": "monkeys",
+    "name": "Monkeys Skateboarding",
+    "url": "https://monkeysskateboarding.com",
+    "country": "CO",
+    "currency": "COP",
+    "market": "CO",
+    "affiliate": { "tag": "", "template": "" },
+    "program": {
+      "found": false,
+      "note": "Sin programa de afiliados publico conocido (revisado 30-dic-2026)."
+    }
+  },
+  {
+    "id": "slamcity",
+    "name": "Slam City Skates",
+    "url": "https://www.slamcity.com",
+    "country": "GB",
+    "currency": "GBP",
+    "market": "UK",
+    "affiliate": { "tag": "", "template": "" },
+    "program": {
+      "found": false,
+      "note": "Sin programa de afiliados publico conocido (revisado 30-dic-2026)."
+    }
+  },
+  {
+    "id": "routeone",
+    "name": "Route One",
+    "url": "https://www.routeone.co.uk",
+    "country": "GB",
+    "currency": "GBP",
+    "market": "UK",
+    "affiliate": { "tag": "", "template": "" },
+    "program": {
+      "found": true,
+      "network": "Sovrn Commerce",
+      "commission": "n/d (visible al unirse)",
+      "cookieDays": 30,
+      "sourceUrl": "",
+      "confirmed": false,
+      "note": "Visto en resultado de buscador: 'Route One Affiliate Program | Sovrn Commerce'. Falta leer la ficha y solicitar plaza."
+    }
+  },
+  {
+    "id": "ccs",
+    "name": "CCS",
+    "url": "https://shop.ccs.com",
+    "country": "US",
+    "currency": "USD",
+    "market": "US",
+    "affiliate": { "tag": "", "template": "" },
+    "program": {
+      "found": true,
+      "network": "FlexOffers",
+      "commission": "4.8%",
+      "cookieDays": 5,
+      "sourceUrl": "https://www.flexoffers.com/affiliate-programs/ccs-com-affiliate-program/",
+      "confirmed": true,
+      "checkedAt": "2026-12-30",
+      "note": "Ficha de FlexOffers leida el 30-dic-2026: 4.8% sobre ventas, cookie de 5 dias."
+    }
+  }
+]
