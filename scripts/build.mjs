@@ -95,13 +95,15 @@ const route = {
   privacy: l => (l === "es" ? "privacidad.html" : "en/privacy.html"),
 };
 const relOf = p => "../".repeat(p.split("/").length - 1);
+const publicPath = p => (p === "index.html" ? "" : p === "en/index.html" ? "en/" : p);
+const publicUrl = p => `${BASE}/${publicPath(p)}`;
 
-function shell({ lang, path: p, title, desc, image, jsonLd, body }) {
+function shell({ lang, path: p, title, desc, image, jsonLd, body, ogType = "website" }) {
   const L = T[lang];
   const rel = relOf(p);
   const other = lang === "es" ? "en" : "es";
   const altPath = p.startsWith("en/") ? p.slice(3) : "en/" + p;
-  const canonical = `${BASE}/${p}`;
+  const canonical = publicUrl(p);
   const og = image ? (image.startsWith("http") ? image : `${BASE}/${rel}${image}`) : `${BASE}/${rel}assets/logo.png`;
   return `<!doctype html>
 <html lang="${L.htmlLang}">
@@ -112,9 +114,10 @@ function shell({ lang, path: p, title, desc, image, jsonLd, body }) {
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${esc(canonical)}">
 <link rel="alternate" hreflang="${lang}" href="${esc(canonical)}">
-<link rel="alternate" hreflang="${other}" href="${esc(BASE + "/" + altPath)}">
+<link rel="alternate" hreflang="${other}" href="${esc(publicUrl(altPath))}">
+<link rel="alternate" hreflang="x-default" href="${esc(publicUrl(p.startsWith("en/") ? p.slice(3) : p))}">
 <link rel="icon" href="${rel}assets/favicon.png" type="image/png">
-<meta property="og:type" content="website">
+<meta property="og:type" content="${ogType}">
 <meta property="og:site_name" content="Mutantes SB store">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
@@ -122,7 +125,7 @@ function shell({ lang, path: p, title, desc, image, jsonLd, body }) {
 <meta property="og:image" content="${esc(og)}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="${rel}styles.css">
-${jsonLd ? `<script type="application/ld+json">${JSON.stringify(jsonLd)}</script>` : ""}
+${jsonLd ? `<script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, "\\u003c")}</script>` : ""}
 </head>
 <body>
 <header class="top">
@@ -188,7 +191,7 @@ function homePage(lang) {
   const p = route.home(lang);
   const rel = relOf(p);
   const shops = new Set(products.flatMap(x => x.offers.map(o => o.retailer)));
-  const date = products[0]?.offers[0]?.checkedAt || "";
+  const date = products.flatMap(x => x.offers.map(o => o.checkedAt)).sort().pop() || "";
   const sortKey = x => { const s = saving(x.offers); return s ? s.pct : 0; };
   const list = [...products].sort((a, b) => sortKey(b) - sortKey(a) || a.name.localeCompare(b.name));
   const cats = Object.keys(CATEGORIES).map(c => ({ c, n: products.filter(x => x.category === c).length })).filter(x => x.n > 0).sort((a, b) => b.n - a.n);
@@ -236,7 +239,7 @@ function productPage(lang, p) {
   const rel = relOf(routeP);
   const s = saving(p.offers);
   const cat = catLabel(p.category, lang);
-  const date = p.offers[0].checkedAt;
+  const date = p.offers.map(o => o.checkedAt).sort().pop();
   const rows = p.offers.map((o, i) => {
     const r = retailerById.get(o.retailer);
     const href = buildAffiliateUrl(r, o.url);
@@ -281,7 +284,7 @@ ${rows}
     })),
   };
   const desc = `${p.name}: ${L.from} ${money(p.offers[0].price, p.currency, lang)} ${L.viewAt(shopName(p.offers[0].retailer))}. ${p.offers.length} ${lang === "es" ? "tiendas comparadas" : "shops compared"}.`;
-  return shell({ lang, path: routeP, title: `${p.name} — ${L.from} ${money(p.offers[0].price, p.currency, lang)} | Mutantes SB store`, desc, image: p.image || "", jsonLd, body });
+  return shell({ lang, path: routeP, title: `${p.name} — ${L.from} ${money(p.offers[0].price, p.currency, lang)} | Mutantes SB store`, desc, image: p.image || "", jsonLd, body, ogType: "product" });
 }
 
 function legalPage(lang, kind) {
@@ -426,7 +429,10 @@ for (const entry of fs.readdirSync(publicDir, { recursive: true })) {
 // sitemap + robots
 const urls = [];
 for (const l of ["es", "en"]) {
-  const add = (p, other) => urls.push(`  <url><loc>${BASE}/${p}</loc><xhtml:link rel="alternate" hreflang="${l}" href="${BASE}/${p}"/><xhtml:link rel="alternate" hreflang="${l === "es" ? "en" : "es"}" href="${BASE}/${other}"/></url>`);
+  const add = (p, other) => {
+    const esP = l === "es" ? p : other;
+    urls.push(`  <url><loc>${publicUrl(p)}</loc><xhtml:link rel="alternate" hreflang="${l}" href="${publicUrl(p)}"/><xhtml:link rel="alternate" hreflang="${l === "es" ? "en" : "es"}" href="${publicUrl(other)}"/><xhtml:link rel="alternate" hreflang="x-default" href="${publicUrl(esP)}"/></url>`);
+  };
   add(route.home(l), route.home(l === "es" ? "en" : "es"));
   for (const cat of Object.keys(CATEGORIES)) if (products.some(p => p.category === cat)) add(route.category(l, cat), route.category(l === "es" ? "en" : "es", cat));
   for (const p of products) add(route.product(l, p.slug), route.product(l === "es" ? "en" : "es", p.slug));

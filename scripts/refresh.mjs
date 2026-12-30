@@ -53,9 +53,12 @@ for (const src of sources) {
 }
 
 const products = buildProducts(retailers, catalogs, { threshold: 0.8, checkedAt: today() });
+const failed = report.sources.filter(s => s.error);
+// Un fallo puntual de una fuente no debe vaciar el comparador: si falla alguna, no se toca products.json.
 report.products = products.length;
 report.offers = products.reduce((n, p) => n + p.offers.length, 0);
-report.ok = products.length > 0;
+report.ok = products.length > 0 && failed.length === 0;
+if (failed.length) process.exitCode = 1;
 
 if (report.ok) {
   fs.writeFileSync(path.join(dataDir, "products.json"), JSON.stringify(products, null, 1) + "\n");
