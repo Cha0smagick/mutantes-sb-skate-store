@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-30T22:00:06.687Z",
+  "ranAt": "2026-12-31T14:39:59.764Z",
   "sources": [
     {
       "id": "ccs",
@@ -9,12 +9,12 @@
     {
       "id": "routeone",
       "fetched": 12529,
-      "normalized": 6008
+      "normalized": 5957
     },
     {
       "id": "skatetilldeath",
       "fetched": 555,
-      "normalized": 537
+      "normalized": 536
     },
     {
       "id": "etnies",
@@ -29,17 +29,17 @@
     {
       "id": "reebok",
       "fetched": 1524,
-      "normalized": 1398
+      "normalized": 1392
     },
     {
       "id": "decathlon",
       "fetched": 573,
-      "normalized": 320
+      "normalized": 317
     },
     {
       "id": "primitive",
       "fetched": 1665,
-      "normalized": 604
+      "normalized": 605
     },
     {
       "id": "phyzics",
@@ -68,18 +68,18 @@
     },
     {
       "id": "edikted",
-      "fetched": 8941,
-      "normalized": 8726
+      "fetched": 11755,
+      "normalized": 11275
     },
     {
       "id": "everlane",
-      "fetched": 7993,
-      "normalized": 3152
+      "fetched": 7995,
+      "normalized": 3138
     },
     {
       "id": "forever21",
-      "fetched": 5248,
-      "normalized": 4963
+      "fetched": 6229,
+      "normalized": 5923
     },
     {
       "id": "gymshark",
@@ -93,18 +93,18 @@
     },
     {
       "id": "oneractive",
-      "fetched": 4014,
-      "normalized": 2191
+      "fetched": 4016,
+      "normalized": 2192
     },
     {
       "id": "princesspolly",
       "fetched": 15000,
-      "normalized": 7290
+      "normalized": 7307
     },
     {
       "id": "titanfitness",
       "fetched": 2568,
-      "normalized": 987
+      "normalized": 995
     },
     {
       "id": "xeroshoes",
@@ -113,15 +113,15 @@
     },
     {
       "id": "firstphorm",
-      "fetched": 239,
-      "normalized": 176
+      "fetched": 537,
+      "normalized": 442
     }
   ],
-  "products": 355,
-  "offers": 723,
+  "products": 349,
+  "offers": 711,
   "fx": {
     "ok": true,
-    "date": "2026-12-30"
+    "date": "2026-12-31"
   },
   "ok": true
 }
