@@ -1,5 +1,5 @@
 {
-  "ranAt": "2027-01-01T15:04:03.115Z",
+  "ranAt": "2027-01-02T13:50:52.030Z",
   "sources": [
     {
       "id": "ccs",
@@ -9,12 +9,12 @@
     {
       "id": "routeone",
       "fetched": 12529,
-      "normalized": 5945
+      "normalized": 5928
     },
     {
       "id": "skatetilldeath",
-      "fetched": 555,
-      "normalized": 536
+      "fetched": 553,
+      "normalized": 537
     },
     {
       "id": "etnies",
@@ -29,12 +29,12 @@
     {
       "id": "reebok",
       "fetched": 1559,
-      "normalized": 1425
+      "normalized": 1419
     },
     {
       "id": "decathlon",
       "fetched": 573,
-      "normalized": 317
+      "normalized": 323
     },
     {
       "id": "primitive",
@@ -54,7 +54,7 @@
     {
       "id": "allbirds",
       "fetched": 324,
-      "normalized": 322
+      "normalized": 317
     },
     {
       "id": "bowflex",
@@ -69,17 +69,17 @@
     {
       "id": "edikted",
       "fetched": 11756,
-      "normalized": 11262
+      "normalized": 11256
     },
     {
       "id": "everlane",
       "fetched": 7995,
-      "normalized": 3086
+      "normalized": 3058
     },
     {
       "id": "forever21",
-      "fetched": 6220,
-      "normalized": 5915
+      "fetched": 6203,
+      "normalized": 5909
     },
     {
       "id": "gymshark",
@@ -93,18 +93,18 @@
     },
     {
       "id": "oneractive",
-      "fetched": 4015,
-      "normalized": 2191
+      "fetched": 4010,
+      "normalized": 2186
     },
     {
       "id": "princesspolly",
       "fetched": 15000,
-      "normalized": 7210
+      "normalized": 7145
     },
     {
       "id": "titanfitness",
       "fetched": 2568,
-      "normalized": 979
+      "normalized": 966
     },
     {
       "id": "xeroshoes",
@@ -114,14 +114,14 @@
     {
       "id": "firstphorm",
       "fetched": 536,
-      "normalized": 442
+      "normalized": 441
     }
   ],
   "products": 352,
   "offers": 718,
   "fx": {
     "ok": true,
-    "date": "2027-01-01"
+    "date": "2027-01-02"
   },
   "ok": true
 }
